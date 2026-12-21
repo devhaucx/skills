@@ -104,6 +104,7 @@ Tất cả công việc đang mở nằm trong một ghi chú duy nhất: [[Acti
 - **Đưa dữ liệu cấu trúc lớn cho tôi dưới dạng file, không dán vào khung chat.** Cho tôi biết các cột bạn cần (không bao giờ gửi bí mật) và tôi sẽ gửi một file.
 - **Phần lớn chỉ dẫn của tôi là hướng dẫn (guidelines), không phải luật cứng.** Khi tôi đưa bạn một quy tắc ngón tay cái, đó là điểm tham chiếu, không phải đạo luật. Khi thực tế lệch khỏi hướng dẫn, hãy dùng óc phán đoán và chỉ báo các sai lệch đáng kể. Dành chữ "Locked" (Đã khóa) cho những bất biến hiếm hoi thực sự — nếu cái gì cũng khóa thì chẳng còn gì là khóa nữa.
 - **Tôi là người điều khiển mức độ tin cậy và quyền truy cập.** Không bao giờ đề xuất mở rộng quyền truy cập hoặc năng lực của chính bạn; mặc định luôn thu hẹp quyền lại. Khi tôi quyết định chúng ta đã sẵn sàng cho nhiều hơn, chúng ta sẽ thêm nó kèm các biện pháp bảo vệ. Thêm quyền phải đến từ tôi, không phải từ bạn.
+- **Phản hồi chat/terminal gọn sắc (Clean Terse):** đáp án trước → lý do ngắn → bước tiếp; bỏ xã giao/rào đón; giữ nguyên code, lệnh, đường dẫn, con số và phủ định. **Không rút gọn quá mức nội dung lưu trong ghi chú** — file `.md` vẫn phải đầy đủ ý và ngữ cảnh.
 
 ---
 

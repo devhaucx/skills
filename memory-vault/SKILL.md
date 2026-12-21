@@ -1,6 +1,6 @@
 ---
 name: memory-vault
-description: Thiết lập và vận hành kho bộ nhớ Obsidian 3 lớp (nguồn thô bất biến _raw/, tri thức biên dịch concepts/entities/references/synthesis, Zero-Inbox Auto-Capture, Memory-First, Smart Merge, Focus Gate, và 3 Job Ingest/Query/Lint).
+description: Kho bộ nhớ Obsidian 3 lớp (`_raw/`, tri thức biên dịch, `log.md`). Dùng khi thiết lập vault, lưu tri thức, hỏi Memory-First, hoặc bảo trì/lint.
 ---
 
 # Memory Vault Skill

@@ -1,19 +1,25 @@
 ---
 name: skill-manager
-description: Quản lý toàn bộ kho skills với 3 chế độ: migrate (chuyển đổi sạch lâu dài), sync (loop kiểm tra cập nhật qua sources.json), và project-setup (nạp tạm bản mới nhất qua packs.json, kèm đánh giá repo mới).
+description: Quản lý vòng đời skills. Dùng cho `pack add|run|rm` (mượn tạm bản mới nhất qua packs.json) và `keep add|sync|rm` (lưu lâu dài qua sources.json).
 ---
 
 # Skill Manager
 
 Một nơi duy nhất quản lý toàn bộ vòng đời skills trong `/home/hau-cx/dev/mine/skills/`:
 
-1. **`migrate`** — chuyển đổi skill đáng giá lâu dài (tiếng Việt tự nhiên, sạch, lưu vào `<category>/<ten-skill>`).
-2. **`sync`** — loop kiểm tra cập nhật cho các skill đã migrate (theo `sources.json`).
-3. **`project-setup`** — nạp tạm bản mới nhất từ các repo dev/setup hay thay đổi (security, modern web, cloudflare...) qua `/tmp/skill-cache/` theo `packs.json`, không cài lâu dài vào kho cá nhân.
+| Nhóm | Lệnh | Tác dụng |
+|---|---|---|
+| **`pack`** *(mượn tạm bản mới nhất — `packs.json`)* | `pack add <url>` | Đánh giá `ADD / SKIP / REPLACE` rồi thêm repo dev/setup |
+| | `pack run` | Chạy `project-setup` (luôn kéo bản mới nhất) |
+| | `pack rm <id>` | Gỡ repo khỏi `packs.json` |
+| **`keep`** *(giữ lâu dài — `sources.json`)* | `keep add <path\|url>` | Chấm điểm & chuyển đổi skill vào `<category>/<skill>` |
+| | `keep sync` | Loop kiểm tra cập nhật cho các skill đã lưu |
+| | `keep rm <id>` | Gỡ repo khỏi `sources.json` |
 
 ## Nguyên tắc chung
-- **Giữ skill sạch:** bỏ `LICENSE`, `about.md`, ghi chú nguồn gốc và trích dẫn thừa trong thân `SKILL.md`; mọi metadata theo dõi nguồn chỉ nằm trong `sources.json` / `packs.json`.
-- **An toàn trước tiên:** không tự `git pull` ghi đè repo local; luôn xuất bảng đề xuất và **chờ duyệt** trước khi `MERGE`, `REPLACE` hoặc ghi thay đổi vào `packs.json`.
+- **Giữ skill sạch:** chỉ giữ hướng dẫn thực thi tiếng Việt tự nhiên, code, lệnh và YAML cần thiết; bỏ `LICENSE`, `about.md` và mọi trích dẫn thừa. Metadata nguồn chỉ lưu trong `sources.json` / `packs.json`.
+- **An toàn trước tiên:** chỉ `git fetch`/so diff ở chế độ đọc; luôn xuất bảng đề xuất và chờ duyệt trước khi `MERGE`, `REPLACE` hoặc sửa `packs.json`.
+- **Phản hồi gọn sắc (Clean Terse):** đáp án trước → lý do ngắn → bước tiếp; bỏ xã giao/rào đón; giữ nguyên code, lệnh, đường dẫn, con số và phủ định.
 
 ---
 

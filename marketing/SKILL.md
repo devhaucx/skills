@@ -1,6 +1,6 @@
 ---
 name: marketing
-description: Thực hiện mọi công việc marketing thực chiến (copy, sales page, opt-in page, ads, email, lead magnet, phễu bán hàng, content, analytics). Tự động nạp nguyên lý cốt lõi và playbook đúng tác vụ trước khi viết.
+description: Playbook marketing thực chiến. Dùng khi viết copy, sales/opt-in page, ads, email, lead magnet, content, phễu bán hàng, hoặc đọc analytics.
 allowed-tools: Read
 ---
 

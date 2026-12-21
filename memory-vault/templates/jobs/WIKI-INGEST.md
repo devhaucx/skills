@@ -24,8 +24,8 @@ type: guide
 ## Quy tắc
 - **Không sửa hoặc xóa file gốc** trong `04 - Resources/_raw/`.
 - Nguồn nằm trong `00 - Inbox/` → chuyển bản gốc dài hạn vào `04 - Resources/_raw/` và dọn mục đã xử lý khỏi Inbox.
-- **Đường dẫn nguồn phải tương đối** (ví dụ `04 - Resources/_raw/ten-file.pdf` hoặc URL gốc), không dùng đường dẫn tuyệt đối (`/home/...`, `/Users/...`, `C:\...`).
-- **Với cuộc trò chuyện:** không chép nguyên văn hỏi đáp; chỉ chắt lọc đúng những thông tin quan trọng, kết luận và điều cốt lõi đã làm rõ.
+- **Đường dẫn nguồn tương đối:** ghi `sources:` từ gốc vault (ví dụ `04 - Resources/_raw/ten-file.pdf`) hoặc URL gốc.
+- **Với cuộc trò chuyện:** chắt lọc đúng thông tin quan trọng, kết luận và điều cốt lõi đã làm rõ.
 - **Với tài liệu dài (sách, PDF lớn):** tách thành 1 note index mỏng + các note con thay vì nhồi hết vào 1 file.
 - **Với ghi chú kỹ thuật / fix bug / quy trình:** thêm mục `## Cái bẫy đã gặp` (và `## Kiểm chứng` nếu có bước test nhanh).
 
@@ -38,6 +38,12 @@ type: guide
 6. Ghi 1 dòng append-only vào `04 - Resources/log.md`:
    `- [YYYY-MM-DDTHH:MM:SS] INGEST source="<nguồn-tương-đối-hoặc-url>" pages_created=<n> pages_updated=<n>`
 7. Báo ngắn gọn: đã nâng cấp/tạo trang nào, nối link nào, và có mâu thuẫn nào cần duyệt không.
+
+## Điều kiện hoàn tất
+- File gốc dài hạn nằm an toàn trong `04 - Resources/_raw/` (nguyên vẹn) và `00 - Inbox/` đã sạch mục xử lý.
+- Mọi trang tạo/sửa có frontmatter đầy đủ, `sources:` tương đối (hoặc URL), `updated:` đúng ngày, và đã nối `[[wikilink]]`.
+- Mọi folder index đã chạm tới có dòng mô tả **≤ 60 ký tự**.
+- Đã thêm đúng 1 dòng `INGEST` mới vào `04 - Resources/log.md`.
 
 ## Bài học
 -
