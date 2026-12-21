@@ -1,0 +1,15 @@
+# Obsidian UI state (thay đổi liên tục, gây conflict khi sync Git)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+.trash/
+
+# Hệ điều hành & file tạm
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Bí mật (không bao giờ commit)
+.env
+.env.*

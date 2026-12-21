@@ -1,0 +1,22 @@
+{
+  "cache_dir": "/tmp/skill-cache",
+  "sources": {
+    "cloudflare-security-audit": {
+      "remote": "https://github.com/cloudflare/security-audit-skill.git",
+      "branch": "main",
+      "local_path": "",
+      "skills_root": "skills",
+      "domains": ["security", "audit"],
+      "note": "Review bảo mật mã nguồn, API, diff review và audit 6 pha"
+    }
+  },
+  "flows": {
+    "project-setup": [
+      {
+        "source": "cloudflare-security-audit",
+        "skills": ["security-audit"],
+        "role": "Rà soát bảo mật & trust boundary cho codebase"
+      }
+    ]
+  }
+}
