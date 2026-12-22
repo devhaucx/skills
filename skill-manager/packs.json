@@ -8,6 +8,22 @@
       "skills_root": "skills",
       "domains": ["security", "audit"],
       "note": "Review bảo mật mã nguồn, API, diff review và audit 6 pha"
+    },
+    "modern-web-guidance": {
+      "remote": "https://github.com/GoogleChrome/modern-web-guidance.git",
+      "branch": "main",
+      "local_path": "",
+      "skills_root": "skills",
+      "domains": ["web", "frontend", "ui", "performance"],
+      "note": "Chuẩn HTML/CSS/JS hiện đại, CWV, accessibility (chạy qua npx modern-web-guidance@latest)"
+    },
+    "chrome-devtools-mcp": {
+      "remote": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
+      "branch": "main",
+      "local_path": "",
+      "skills_root": "skills",
+      "domains": ["devtools", "browser", "debug", "performance"],
+      "note": "Debug trình duyệt thật qua Chrome DevTools MCP/CLI (LCP, a11y, cookie, memory leak)"
     }
   },
   "flows": {
@@ -16,6 +32,16 @@
         "source": "cloudflare-security-audit",
         "skills": ["security-audit"],
         "role": "Rà soát bảo mật & trust boundary cho codebase"
+      },
+      {
+        "source": "modern-web-guidance",
+        "skills": ["modern-web-guidance"],
+        "role": "Chuẩn HTML/CSS/JS, UI, hiệu năng & accessibility cho frontend"
+      },
+      {
+        "source": "chrome-devtools-mcp",
+        "skills": ["*"],
+        "role": "Debug & đo hiệu năng trên trình duyệt thật qua Chrome DevTools MCP/CLI"
       }
     ]
   }

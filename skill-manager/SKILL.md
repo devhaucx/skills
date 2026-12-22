@@ -55,14 +55,18 @@ Nhãn quyết định: **`ADD`** (thêm mới) · **`SKIP`** (bỏ qua / dư th�
    |---|---|---|---|---|---|
 4. Sau khi duyệt: cập nhật skill, `skills/README.md`, và ghi `synced_commit` / `last_commit` / `last_checked` vào `sources.json`.
 
-## Chế độ 3 — `project-setup` (Nạp tạm bản mới nhất từ `packs.json`)
-- **Chạy setup:**
+## Chế độ 3 — `project-setup` (Nạp & cài bản mới nhất vào project từ `packs.json`)
+- **Chạy setup (`pack run`):**
   1. Nếu `local_path` tồn tại: đọc thẳng từ đó (không tự `pull`). Nếu dùng `remote`:
      - Chưa có `/tmp/skill-cache/<id>` (hoặc `remote` đã đổi / lỗi cache) → xóa cũ (nếu có) và chạy `git clone --depth 1 --branch <branch> <remote> /tmp/skill-cache/<id>`.
      - Đã có → chạy `git -C /tmp/skill-cache/<id> fetch --depth 1 origin <branch> && git -C /tmp/skill-cache/<id> reset --hard FETCH_HEAD` (đảm bảo luôn mới nhất, không bao giờ kẹt vì force-push/rebase).
      - In 1 dòng xác nhận phiên bản cho mỗi repo: `<id> — <short-sha> (YYYY-MM-DD) — mới nhất`.
   2. Với nguồn có `"skills": ["*"]`, quét metadata (`name` + `description`) để người dùng chọn nhanh skill con phù hợp stack dự án.
-  3. Đọc và chạy tuần tự từng `SKILL.md` đã chọn; báo cáo bằng tiếng Việt tự nhiên.
+  3. **Cài trực tiếp vào project theo cấu trúc phân cấp (không cài phẳng / flat):**
+     - Xác định thư mục skills của project (dùng thư mục đang có như `.claude/skills/` hoặc `.agents/skills/`; mặc định `.claude/skills/` nếu chưa có).
+     - Tạo sẵn thư mục đích (`mkdir -p <project>/.claude/skills/<pack-id>/<skill-name>`), rồi copy từng skill con đã chọn (giữ nguyên các thư mục phụ như `references/`, `sections/` đi kèm `SKILL.md` để không gãy liên kết nội bộ). Nếu dùng `rsync`, bắt buộc kèm `--mkpath` và nối bằng `&&`.
+     - **Chỉ xóa `/tmp/skill-cache` sau khi copy thành công VÀ kiểm tra `diff -rq` khớp giữa nguồn trong cache và bản vừa copy vào project.** Nếu copy hoặc `diff` lỗi, giữ nguyên `/tmp/skill-cache` và báo lỗi rõ ràng.
+     - Hiển thị danh sách tên lệnh/skill vừa cài để người dùng nhìn thấy và gọi lại dễ dàng.
 - **Đánh giá trước khi thêm repo mới vào `packs.json`:**
   1. Quét metadata (`name` + `description`) và `domains` của repo mới.
   2. So với các repo đang có theo 3 tiêu chí: **Mức trùng lặp (Overlap)** · **Giá trị mới (Unique Value)** · **Độ cập nhật & độ tin cậy**.
