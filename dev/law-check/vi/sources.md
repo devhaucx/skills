@@ -28,6 +28,9 @@ Cập nhật danh mục: **21/11/2026**. Nếu cách ngày kiểm tra hơn **3 t
 | **AI** | Luật AI `134/2025/QH15` | 01/03/2026 | Chuyển tiếp 12/18 tháng (Điều 35); chưa có NĐ xử phạt riêng |
 | **AI** | NĐ `142/2026/NĐ-CP` | 01/05/2026 | Điều 18 gắn nhãn nội dung do AI tạo ra |
 | **Mobile App** | `42/VBHN-BCT` & NĐ `147/2024` | 04/06/2026 · 25/12/2024 | `42/VBHN-BCT` cần tra lại căn cứ sau 01/07/2026; NĐ `147/2024` quản lý MXH/game |
+| **Dữ liệu (ngoài cá nhân)** | Luật Dữ liệu `60/2024/QH15` & NĐ `363/2026/NĐ-CP` | — · 11/11/2026 | `CẦN TRA CỨU`: chưa đưa vào checklist; NĐ `363/2026` khác NĐ `330/2026` |
+| **Công nghệ số** | Luật CNCNS `71/2025/QH15` | — | `CẦN TRA CỨU`: chưa đưa vào checklist |
+| **Viễn thông** | NĐ `163/2024/NĐ-CP` | — | `CẦN TRA CỨU`: hướng dẫn Luật Viễn thông, chưa đưa vào checklist |
 
 ## Mức phạt
 Không tự suy diễn con số từ trí nhớ. Khi cần nêu mức phạt cụ thể, bắt buộc tra trực tiếp văn bản xử phạt còn hiệu lực trên `congbao.chinhphu.vn` hoặc `vbpl.vn` trong phiên; nếu không tra được thì ghi **`mức phạt: CHƯA XÁC MINH`**.

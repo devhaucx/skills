@@ -15,7 +15,7 @@ Chỉ chạy các nhóm thực sự áp dụng sau khi phân loại repo theo `S
 - [ ] Hiển thị rõ **thông tin chủ sở hữu**, MST/mã định danh, địa chỉ, kênh liên hệ & hỗ trợ khiếu nại.
 - [ ] Công khai **giá (đã gồm/chưa gồm thuế phí), phương thức thanh toán, vận chuyển, đổi trả/hoàn tiền**.
 - [ ] **Nhãn hàng hóa (NĐ 37/2026):** công khai nội dung nhãn bắt buộc khi bán sản phẩm trên nền tảng TMĐT (Điều 41, 42).
-- [ ] **Thủ tục Bộ Công Thương:** nhắc kiểm tra nghĩa vụ thông báo/đăng ký (khung cũ được chuyển tiếp đến 30/06/2027 theo Điều 41 Luật 122/2025).
+- [ ] **Thủ tục Bộ Công Thương:** nhắc kiểm tra nghĩa vụ **Thông báo** (bán hàng trực tiếp) hoặc **Đăng ký** (nền tảng trung gian/có người bán thứ ba) tại `moit.gov.vn` (khung cũ chuyển tiếp đến 30/06/2027 theo Điều 41 Luật 122/2025).
 - [ ] **Nền tảng trung gian / có người bán thứ ba:** có quy chế hoạt động, cơ chế giải quyết khiếu nại trực tuyến (khoản 4 Điều 17 Luật 122/2025), và xác thực điện tử người bán/livestream (từ 01/01/2027 theo NĐ 248/2026).
 
 ## 3. An ninh mạng & Bảo vệ người tiêu dùng *(Luật 116/2025, NĐ 333/2026, Luật 19/2023)*
@@ -39,3 +39,12 @@ Chỉ chạy các nhóm thực sự áp dụng sau khi phân loại repo theo `S
 - [ ] Có tính năng **xóa tài khoản trong app** nếu app cho phép tạo tài khoản.
 - [ ] App bán hàng/TMĐT: gắn cờ kiểm tra hiệu lực hướng dẫn mới sau 01/07/2026 (`42/VBHN-BCT`).
 - [ ] Mạng xã hội / diễn đàn / game: gắn cờ kiểm tra giấy phép & quản lý nội dung theo NĐ 147/2024.
+
+## 7. Khối bắt buộc khi soạn Chính sách bảo mật & Form đồng ý
+Khi người dùng yêu cầu soạn mới, đảm bảo đủ các khối theo Luật 91/2025 & NĐ 356/2025:
+- Thông tin **bên kiểm soát dữ liệu** (tên, địa chỉ, email/đầu mối liên hệ).
+- **Danh mục dữ liệu thu thập** (cơ bản vs nhạy cảm) và **mục đích xử lý** cụ thể từng loại.
+- **Cơ chế xin đồng ý rõ ràng** (opt-in, không tích sẵn, tách riêng mục đích marketing/tracking).
+- **Thời hạn lưu trữ**, **bên thứ ba được chia sẻ** và việc **chuyển dữ liệu xuyên biên giới** (nếu có).
+- **Quyền của người dùng** (xem, sửa, xóa, rút lại sự đồng ý) và cách thực hiện.
+- **Ngày hiệu lực / cập nhật gần nhất** + ghi chú nhắc kiểm tra lại bởi luật sư trước khi công bố.
