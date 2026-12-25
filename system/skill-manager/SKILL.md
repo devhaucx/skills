@@ -15,7 +15,7 @@ Quản lý toàn bộ skills trong `/home/hau-cx/dev/mine/skills/` bằng helper
 | **`keep`** *(giữ lâu dài — `sources.json`)* | `node .../manage.js keep-sync` | Kiểm tra commit mới từ remote (`FETCH_HEAD` / `ls-remote`) cho các nguồn đã lưu |
 | | `keep add <path\|url>` | AI chấm hiệu quả & chuyển đổi skill sạch vào `<category>/<skill>` |
 | | `node .../manage.js keep-rm <id>` | Gỡ repo khỏi `sources.json` |
-| **Tiện ích** | `node .../manage.js list` · `clean-cache` | Liệt kê toàn bộ `packs`/`keep` · Xóa cache `/tmp/skill-cache` |
+| **Tiện ích** | `node .../manage.js link` · `list` · `clean-cache` | Đồng bộ symlink vào `~/.claude/skills` & `~/.agents/skills` (tự dọn link gãy) · Liệt kê `packs`/`keep` · Xóa cache `/tmp/skill-cache` |
 
 ## Quy tắc cho AI khi chạy `add` & `keep sync`
 - **`pack add <url>`:** Đọc `packs.json`, đối chiếu `domains` và chức năng thực tế để phán quyết **`ADD` / `SKIP` / `REPLACE`** (chống dư thừa). Chỉ ghi vào `packs.json` sau khi người dùng xác nhận; không tạo `/tmp` trước khi chạy `pack-run`.

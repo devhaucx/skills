@@ -7,6 +7,7 @@
  *   node manage.js keep-sync
  *   node manage.js keep-rm <id>
  *   node manage.js list
+ *   node manage.js link
  *   node manage.js clean-cache
  */
 
@@ -246,6 +247,75 @@ if (action === 'pack-run') {
   for (const [id, m] of keepList) {
     console.log(`- ${id}: ${m.note || m.remote || m.local_path}`);
   }
+} else if (action === 'link') {
+  const os = require('os');
+  const skillsRepo = path.resolve(ROOT, '..', '..');
+  const targetDirs = [
+    path.join(os.homedir(), '.claude', 'skills'),
+    path.join(os.homedir(), '.agents', 'skills'),
+  ];
+  const discovered = findSkillDirs(skillsRepo).filter((rel) => {
+    const parts = rel.split(path.sep);
+    return !parts.includes('templates') && !parts.includes('scripts');
+  });
+
+  // Deduplicate by basename (keep first match)
+  const skillMap = new Map();
+  for (const rel of discovered) {
+    const abs = path.join(skillsRepo, rel);
+    const name = path.basename(rel);
+    if (!skillMap.has(name)) skillMap.set(name, abs);
+  }
+
+  for (const dir of targetDirs) {
+    fs.mkdirSync(dir, { recursive: true });
+    console.log(`[link] Target: ${dir}`);
+
+    // Remove broken symlinks pointing into skillsRepo
+    for (const entry of fs.readdirSync(dir)) {
+      const full = path.join(dir, entry);
+      let stat;
+      try {
+        stat = fs.lstatSync(full);
+      } catch {
+        continue;
+      }
+      if (!stat.isSymbolicLink()) continue;
+      const target = fs.readlinkSync(full);
+      const resolved = path.resolve(dir, target);
+      if (resolved.startsWith(skillsRepo + path.sep) && !fs.existsSync(full)) {
+        fs.unlinkSync(full);
+        console.log(`  - removed broken symlink: ${entry} -> ${target}`);
+      }
+    }
+
+    // Create or update symlinks
+    for (const [name, abs] of skillMap.entries()) {
+      const dest = path.join(dir, name);
+      let exists = false;
+      try {
+        const st = fs.lstatSync(dest);
+        if (st.isSymbolicLink()) {
+          const cur = path.resolve(dir, fs.readlinkSync(dest));
+          if (cur === abs) {
+            exists = true;
+          } else {
+            fs.unlinkSync(dest);
+          }
+        } else {
+          console.warn(`  [!] Skipping ${name}: non-symlink already exists at ${dest}`);
+          continue;
+        }
+      } catch {
+        // does not exist
+      }
+      if (!exists) {
+        fs.symlinkSync(abs, dest);
+        console.log(`  + linked: ${name} -> ${abs}`);
+      }
+    }
+  }
+  console.log(`[link] Done. ${skillMap.size} skill(s) synced.`);
 } else if (action === 'clean-cache') {
   const packs = loadJson(PACKS_PATH);
   const cacheDir = packs?.cache_dir || '/tmp/skill-cache';
