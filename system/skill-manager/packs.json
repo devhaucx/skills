@@ -27,6 +27,15 @@
       "skills_root": "skills",
       "domains": ["devtools", "browser", "debug", "performance"],
       "note": "Debug trình duyệt thật qua Chrome DevTools MCP/CLI (LCP, a11y, cookie, memory leak)"
+    },
+    "nvidia-skillspector": {
+      "remote": "https://github.com/NVIDIA/SkillSpector.git",
+      "branch": "main",
+      "commit": "",
+      "local_path": "",
+      "skills_root": "skills",
+      "domains": ["security", "skills", "mcp", "audit"],
+      "note": "Soi an toàn AI agent skills & MCP trước khi cài (prompt injection, tool poisoning, trigger risk)"
     }
   },
   "flows": {
@@ -45,6 +54,13 @@
         "source": "chrome-devtools-mcp",
         "skills": ["*"],
         "role": "Debug & đo hiệu năng trên trình duyệt thật qua Chrome DevTools MCP/CLI"
+      }
+    ],
+    "skill-vetting": [
+      {
+        "source": "nvidia-skillspector",
+        "skills": ["skill-inspector"],
+        "role": "Kiểm duyệt bảo mật skill & MCP lạ trước khi cài (APPROVE / CAUTION / REJECT)"
       }
     ]
   }
