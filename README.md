@@ -15,7 +15,8 @@ Kho skills cá nhân được phân nhóm theo **chức năng** (`<nhóm>/<skill
 | `sharpen` | `productivity/` | Vay mượn (`sources.json`) | Đào sâu đề bài/prompt cấp chuyên gia (sâu hơn, không to hơn) trước khi giao việc |
 | `unslop` | `productivity/` | Vay mượn (`sources.json`) | Cắt sạch mùi "văn AI" khỏi bài viết, tài liệu, email và nội dung marketing |
 | `marketing` | `business/` | Tự xây | Bộ tài liệu & nguyên lý marketing (offer, định giá, lead magnet, nội dung, chuyển đổi) |
+| `ship-judge` | `dev/` | Tự xây (chắt lọc) | Kiểm định độc lập trước khi ship: Judge + triage bằng bằng chứng, Stranger Test từ bản sạch, Cut Plan khi gấp deadline |
 
 ## Quy ước mở rộng
-- Thêm lĩnh vực mới (ví dụ `dev/`, `finance/`, `content/`) ngang hàng với `system/`, `productivity/`, `business/`.
+- Thêm lĩnh vực mới (ví dụ `finance/`, `content/`) ngang hàng với `system/`, `productivity/`, `business/`, `dev/`.
 - Cập nhật bảng trên và `system/skill-manager/sources.json` (nếu là skill vay mượn) khi thêm hoặc gỡ skill.

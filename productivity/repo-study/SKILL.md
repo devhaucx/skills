@@ -16,6 +16,7 @@ Phân tích 1 repo qua đối thoại ngắn, từng vòng — giúp nắm đún
 
 ## Nguyên tắc
 - **Khảo sát bằng bằng chứng:** đọc README, cấu trúc thư mục và file lõi thực tế trước khi nhận xét; trích dẫn kèm đường dẫn file đã đọc. Với **repo lớn/nhiều file**, giao bước quét cấu trúc cho sub-agent đọc ở context riêng để giữ sạch phiên chính.
+- **Tiêu chuẩn lọc bền vững (Future-proof):** ưu tiên giữ lại các cơ chế **review độc lập, làm rõ vấn đề, phát hiện điểm mù và kiểm chứng thật** (giá trị lâu dài dù model mạnh lên). Bỏ qua hoặc hạ ưu tiên các hướng dẫn *"cách code chi tiết"* hay hạ tầng nặng dễ lỗi thời.
 - **Giữ nhịp gọn (Clean Terse):** đáp án trước → lý do ngắn → bước tiếp. Không đổ tường chữ; giữ nguyên đường dẫn, lệnh và tên kỹ thuật.
 - **Đi theo từng vòng:** mỗi lượt chỉ đưa **2–3 hướng/câu hỏi gợi mở** để người dùng chọn nhánh muốn đào sâu, rồi chờ phản hồi.
 
