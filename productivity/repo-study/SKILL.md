@@ -42,7 +42,7 @@ Chờ người dùng chọn/hỏi tiếp rồi mới đọc sâu đúng phần �
 ### Bước 3 — Chốt `KEEP / SKIP` & chuyển tiếp (khi người dùng dừng)
 Chốt gọn 2 dòng **Lấy gì (`KEEP`)** và **Bỏ gì (`SKIP`)**, rồi hỏi 1 dòng hướng xử lý tiếp theo:
 - Mode `vault` → chuyển phần `KEEP` sang **`memory-vault` (`WIKI-INGEST`)** (không chép nguyên đoạn hỏi đáp).
-- Mode `skills` → chuyển sang **`skill-manager`** (`keep add` hoặc `pack add`).
+- Mode `skills` → chuyển sang **`skill-manager`** kèm gói 3 dòng (`pack`/`keep` · `skills_root` · `KEEP/SKIP`) và giữ nguyên `/tmp/skill-cache/<id>` để không clone lại.
 - Không lấy gì → dừng và dọn `/tmp/skill-cache/<id>` nếu đã clone tạm.
 
 ## Điều kiện hoàn tất

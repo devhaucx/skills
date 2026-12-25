@@ -18,6 +18,7 @@ Quản lý toàn bộ skills trong `/home/hau-cx/dev/mine/skills/` bằng helper
 | **Tiện ích** | `node .../manage.js link` · `list` · `clean-cache` | Đồng bộ symlink vào `~/.claude/skills` & `~/.agents/skills` (tự dọn link gãy) · Liệt kê `packs`/`keep` · Xóa cache `/tmp/skill-cache` |
 
 ## Quy tắc cho AI khi chạy `add` & `keep sync`
-- **`pack add <url>`:** Đọc `packs.json`, đối chiếu `domains` và chức năng thực tế để phán quyết **`ADD` / `SKIP` / `REPLACE`** (chống dư thừa). Chỉ ghi vào `packs.json` sau khi người dùng xác nhận; không tạo `/tmp` trước khi chạy `pack-run`.
-- **`keep add <path|url>`:** So sánh với skills hiện có trong `/home/hau-cx/dev/mine/skills/` (bỏ qua nếu trùng chức năng yếu hơn, cập nhật hoặc thay thế nếu tốt hơn). Loại bỏ toàn bộ license và câu tham khảo thừa, giữ clean, lưu đúng `<category>/<skill>` và ghi nguồn vào `sources.json`.
+- **Repo mới / lớn:** trước khi `add`, dùng **`repo-study`** (mode `skills`) để lọc `KEEP / SKIP` và dùng lại `/tmp/skill-cache/<id>` (không quét trùng, không clone 2 lần).
+- **`pack add <url>`:** Đọc `packs.json`, đối chiếu `domains` và chức năng thực tế để phán quyết **`ADD` / `SKIP` / `REPLACE`** (chống dư thừa). Chỉ ghi vào `packs.json` sau khi người dùng xác nhận; dọn cache tạm nếu `SKIP`.
+- **`keep add <path|url>`:** So sánh với skills hiện có trong `/home/hau-cx/dev/mine/skills/` (bỏ qua nếu trùng chức năng yếu hơn, cập nhật hoặc thay thế nếu tốt hơn). Loại bỏ toàn bộ license và câu tham khảo thừa, giữ clean, lưu đúng `<category>/<skill>` và ghi nguồn vào `sources.json`; dọn cache tạm sau khi xong.
 - **`keep sync` (chạy 1 lượt toàn bộ `sources.json`):** Chạy `node .../manage.js keep-sync` (chế độ xem trước, chưa ghi đè `last_commit`) → đọc diff của tất cả nguồn có update → trình bày **1 bảng tổng hợp `UPDATE / SKIP`** cho toàn bộ skill bị ảnh hưởng → chờ người dùng chốt 1 lần → áp dụng các thay đổi được duyệt rồi chạy `keep-sync --apply` để khóa `last_commit`.
