@@ -15,21 +15,23 @@ Phân tích 1 repo qua đối thoại ngắn, từng vòng — giúp nắm đún
   - `general` — nắm nhanh bài toán, kiến trúc lõi và các ý tưởng đáng chú ý.
 
 ## Nguyên tắc
-- **Khảo sát bằng bằng chứng:** đọc README, cấu trúc thư mục và file lõi thực tế trước khi nhận xét; trích dẫn kèm đường dẫn file đã đọc. Với **repo lớn/nhiều file**, giao bước quét cấu trúc cho sub-agent đọc ở context riêng để giữ sạch phiên chính.
+- **Học theo 2 lượt (không trả lời vội):**
+  1. **Lượt 1 — Bản đồ:** đọc cây thư mục, `README.md`, `SKILL.md` (nếu có) và danh mục tài liệu (`docs/`, `references/`, `sources/`, `skills/*/SKILL.md`...) để nắm toàn bộ phạm vi.
+  2. **Lượt 2 — Đọc chuyên sâu chức năng:** đọc kỹ mọi file mô tả **chức năng hay, cơ chế, nguồn dữ liệu, quy trình và giới hạn** trước khi kết luận. **Không sa đà đọc code triển khai** trừ khi người dùng yêu cầu riêng. Với **repo lớn/nhiều file**, giao sub-agent đọc theo từng nhóm ở context riêng rồi gom kết quả về.
 - **Tiêu chuẩn lọc bền vững (Future-proof):** ưu tiên giữ lại các cơ chế **review độc lập, làm rõ vấn đề, phát hiện điểm mù và kiểm chứng thật** (giá trị lâu dài dù model mạnh lên). Bỏ qua hoặc hạ ưu tiên các hướng dẫn *"cách code chi tiết"* hay hạ tầng nặng dễ lỗi thời.
-- **Giữ nhịp gọn (Clean Terse):** đáp án trước → lý do ngắn → bước tiếp. Không đổ tường chữ; giữ nguyên đường dẫn, lệnh và tên kỹ thuật.
+- **Giữ nhịp gọn (Clean Terse):** đáp án trước → lý do ngắn → bước tiếp. Đủ ý, không bỏ sót chức năng quan trọng; giữ nguyên đường dẫn và tên kỹ thuật.
 - **Đi theo từng vòng:** mỗi lượt chỉ đưa **2–3 hướng/câu hỏi gợi mở** để người dùng chọn nhánh muốn đào sâu, rồi chờ phản hồi.
 
 ## Quy trình
 
-### Bước 1 — Quét nhanh & tóm tắt lõi
-1. Đọc cấu trúc top-level, `README.md` (hoặc `SKILL.md`), và 1–2 file cốt lõi.
-2. Trình bày ngắn trong **≤ 9 dòng**:
-   - **Bài toán repo giải quyết**
-   - **Kiến trúc / cơ chế lõi** (kèm đường dẫn file chính)
-   - **2–3 điểm mới hoặc hay nhất**
-   - **Trade-off / Giới hạn:** điểm yếu, phụ thuộc hạ tầng hoặc chỗ over-engineered (không tin quảng cáo README)
-   - *(Nếu mode là `vault` hoặc `skills`)* **So sánh nhanh với kho hiện có:** trùng gì · mới gì · đáng chú ý gì.
+### Bước 1 — Quét 2 lượt & tổng hợp đầy đủ
+1. Hoàn tất **Lượt 1 (Bản đồ)** và **Lượt 2 (Đọc chuyên sâu chức năng)** theo nguyên tắc trên trước khi trả lời.
+2. Trình bày gọn nhưng đủ ý:
+   - **Bài toán repo giải quyết & toàn bộ nhóm chức năng chính** (kèm đường dẫn file đã đọc)
+   - **Điểm hay / cơ chế nổi bật** (tập trung *làm được gì & tại sao hay*, không đọc code vụn)
+   - **Nguồn dữ liệu / cách cập nhật** (nếu repo có quản lý tri thức, dữ liệu hoặc luật)
+   - **Trade-off, Giới hạn & Phần còn thiếu** (điểm yếu, phụ thuộc, chỗ *chính repo chưa có / chưa xác minh*, và file nào chưa đọc hết)
+   - *(Nếu mode là `vault` hoặc `skills`)* **So sánh với kho hiện có:** trùng gì · mới gì · đáng chú ý gì.
 
 ### Bước 2 — Vòng hỏi đáp đào sâu (lặp cho tới khi người dùng chốt)
 Đưa ra **2–3 câu hỏi gợi mở** đánh số (`Q1`, `Q2`, `Q3`) kèm đề xuất ngắn hướng đào sâu (`➡️`), xoay quanh:
