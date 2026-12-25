@@ -35,6 +35,57 @@
         "dev/code-review"
       ],
       "note": "Chắt lọc review/audit 4 phần (kiểm tra ngoài diff, expected load) + sổ nợ shortcut:"
+    },
+    "blader-humanizer": {
+      "remote": "https://github.com/blader/humanizer.git",
+      "branch": "main",
+      "local_path": "",
+      "last_commit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
+      "last_checked": "2026-12-25",
+      "skills": [
+        "content/humanizer"
+      ],
+      "note": "Chắt lọc biên tập văn xuôi bớt mùi AI (v5.0.2): 26 patterns A-F, bảo vệ nghĩa/quote, voice matching, bỏ luật cho phép tự thêm fact"
+    },
+    "jakeschincariol-instagram-agent-skill": {
+      "remote": "https://github.com/Jakeschincariol/instagram-agent-skill.git",
+      "branch": "main",
+      "local_path": "",
+      "last_commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+      "last_checked": "2026-12-25",
+      "skills": [
+        "content/short-form",
+        "content/social-growth",
+        "content/social-engage"
+      ],
+      "note": "Gom 12 skill vận hành Instagram thành 3 skill bền vững + templates/voice.md + hooks.md (bỏ ig-human và 5 script Python lỗi/English-only)"
+    },
+    "coreyhaines31-marketingskills": {
+      "remote": "https://github.com/coreyhaines31/marketingskills.git",
+      "branch": "main",
+      "local_path": "",
+      "last_commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "last_checked": "2026-12-25",
+      "skills": [
+        "business/ai-seo",
+        "business/competitor-teardown",
+        "business/measurement-tracking",
+        "business/marketing-ops"
+      ],
+      "note": "Chắt lọc từ 53 skill thành 4 skill thực chiến + 2 script zero-dep (check-ai-crawlers.mjs, teardown.mjs); loại bỏ partner/house-tool promos và skill phổ thông/US-only"
+    },
+    "agricidaniel-claude-seo": {
+      "remote": "https://github.com/AgriciDaniel/claude-seo.git",
+      "branch": "main",
+      "local_path": "",
+      "last_commit": "63e1a5905c709e2149f0143d6c29b67892baa140",
+      "last_checked": "2026-12-25",
+      "skills": [
+        "business/ai-seo",
+        "business/seo-audit",
+        "dev/agent-guards"
+      ],
+      "note": "Bổ sung vào ai-seo (bot-pair, RFC 9309, Vary: Accept, JS SEO 12/2025, deprecated schema 2024-2026, falsifiability), thêm seo-audit (9 hạng mục, drift 17 rules, SERP overlap, backlink gate) và dev/agent-guards (mẫu bảo mật tất định); bỏ runtime Python/Playwright/WeasyPrint và footer Skool"
     }
   },
   "flows": {

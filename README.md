@@ -15,10 +15,20 @@ Kho skills cá nhân được phân nhóm theo **chức năng** (`<nhóm>/<skill
 | `sharpen` | `productivity/` | Vay mượn (`sources.json`) | Đào sâu đề bài/prompt cấp chuyên gia (sâu hơn, không to hơn) trước khi giao việc |
 | `unslop` | `productivity/` | Vay mượn (`sources.json`) | Cắt sạch mùi "văn AI" khỏi bài viết, tài liệu, email và nội dung marketing |
 | `marketing` | `business/` | Tự xây | Bộ tài liệu & nguyên lý marketing (offer, định giá, lead magnet, nội dung, chuyển đổi) |
+| `ai-seo` | `business/` | Vay mượn (`sources.json`) | Tối ưu hiển thị AI (AEO/GEO), audit crawler `robots.txt`/WAF (`check-ai-crawlers.mjs`), agent-readiness & tránh bẫy SEO cũ |
+| `competitor-teardown` | `business/` | Vay mượn (`sources.json`) | Phân tích ngược đối thủ (`teardown.mjs` 22 subcommands), cluster 6 tuần, chuẩn bằng chứng & battle card trung thực |
+| `measurement-tracking` | `business/` | Vay mượn (`sources.json`) | Conversion tracking, attribution, analytics 4 luật, A/B testing (ASA p-value) & audit paid ads (`Unknown ≠ Fail`) |
+| `marketing-ops` | `business/` | Vay mượn (`sources.json`) | Shared context `product-marketing.md` (`Costs us` + `Learnings`), agent loops 9 phần, repo-to-launch/claim-drift, dissenter & cold email guardrails |
+| `seo-audit` | `business/` | Vay mượn (`sources.json`) | Audit SEO kỹ thuật & nội dung 9 hạng mục, SEO Drift 17 rule diff, SERP-overlap clustering, SXO & cổng đủ dữ liệu backlink |
 | `ship-judge` | `dev/` | Tự xây (chắt lọc) | Kiểm định độc lập trước khi ship: Judge + triage bằng bằng chứng, Stranger Test từ bản sạch, Cut Plan khi gấp deadline |
 | `law-check` | `dev/` | Tự xây (chắt lọc) | Kiểm tra tuân thủ pháp luật mới nhất theo quốc gia (`vi/`) cho repo/website/mobile app, kèm cơ chế tự kiểm chứng độ mới nguồn luật |
 | `code-review` | `dev/` | Vay mượn (`sources.json`) | Review diff/PR hoặc audit repo theo rủi ro thực tế (caller ngoài diff, expected load, finding 4 phần) + quét sổ nợ `shortcut:` |
 | `unslop-ui` | `dev/` | Tự xây (chắt lọc) | Biến giao diện AI/vibecoded thành UI có cá tính riêng qua Audit → Direction 5 dòng → 9 lượt thiết kế chuẩn |
+| `agent-guards` | `dev/` | Vay mượn (`sources.json`) | Mẫu guard bảo mật tất định cho AI agent (read-only SQL, budget gate, credential isolation, SSRF DNS-pinning, safe Git/PR publishing) |
+| `humanizer` | `content/` | Vay mượn (`sources.json`) | Biên tập văn xuôi bớt mùi AI (cô đọng từ `blader/humanizer` v5.0.2): 26 patterns A–F, bảo vệ nghĩa/quote, voice matching, chống prompt injection, 4 chế độ output |
+| `short-form` | `content/` | Vay mượn (`sources.json`) | Tạo kịch bản video ngắn + beat sheet (`hooks.md` 26 công thức), carousel, caption (Job A/B), stories & repurpose (kèm `content/templates/voice.md`) |
+| `social-growth` | `content/` | Vay mượn (`sources.json`) | Chiến lược tăng trưởng: nghiên cứu outlier & swipe file, kế hoạch tuần từ chuyện thật, hậu kiểm (hook vs profile) và rubric profile 100 điểm |
+| `social-engage` | `content/` | Vay mượn (`sources.json`) | Tương tác thật: 9 kiểu comment, triage reply 6 bucket (`QUESTION → REEL`), DM theo trigger + 2 follow-up (chống spam/ToS) |
 
 ## Quy ước mở rộng
 - Thêm lĩnh vực mới (ví dụ `finance/`, `content/`) ngang hàng với `system/`, `productivity/`, `business/`, `dev/`.
