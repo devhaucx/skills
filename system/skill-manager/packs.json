@@ -54,6 +54,20 @@
         "hunt"
       ],
       "note": "Bộ skill bug bounty / red-team / săn lỗ hổng theo stack (web, API, cloud, Next.js, Node, mobile, Web3)"
+    },
+    "checklist-design": {
+      "remote": "https://github.com/Checklist-Design/skills.git",
+      "branch": "main",
+      "commit": "",
+      "local_path": "",
+      "skills_root": "skills",
+      "domains": [
+        "ui",
+        "ux",
+        "design",
+        "review"
+      ],
+      "note": "112 checklist UI/UX offline từ checklist.design (audit & critique cho web, mobile, flow, design system)"
     }
   },
   "flows": {
@@ -96,6 +110,15 @@
           "skill-inspector"
         ],
         "role": "Kiểm duyệt bảo mật skill & MCP lạ trước khi cài (APPROVE / CAUTION / REJECT)"
+      }
+    ],
+    "ui-review": [
+      {
+        "source": "checklist-design",
+        "skills": [
+          "checklist-design"
+        ],
+        "role": "Kiểm tra độ đầy đủ UI/UX theo 112 checklist từ checklist.design (audit & critique)"
       }
     ]
   }
