@@ -153,6 +153,33 @@ if (action === 'pack-run') {
       console.log(`  + ${srcKey}/${skillName} -> ${projectSkillsDir}/${srcKey}/${skillName}`);
     }
   }
+
+  // Ensure Vietnamese output rule exists when running project-setup
+  if (flowName === 'project-setup') {
+    const langRule = [
+      '## Ngôn ngữ',
+      '- Luôn trả lời và xuất mọi tài liệu (kể cả khi dùng skill/nguồn tiếng Anh) bằng **tiếng Việt** ngắn gọn, tự nhiên.',
+      '- Giữ nguyên tiếng Anh cho code, lệnh CLI, đường dẫn, tên API/biến, log lỗi và thuật ngữ kỹ thuật chuyên ngành.',
+    ].join('\n');
+    const agentsPath = path.join(process.cwd(), 'AGENTS.md');
+    const claudePath = path.join(process.cwd(), 'CLAUDE.md');
+    const hasRule =
+      (fs.existsSync(agentsPath) && fs.readFileSync(agentsPath, 'utf8').includes('## Ngôn ngữ')) ||
+      (fs.existsSync(claudePath) && fs.readFileSync(claudePath, 'utf8').includes('## Ngôn ngữ'));
+
+    if (!hasRule) {
+      if (fs.existsSync(agentsPath)) {
+        fs.appendFileSync(agentsPath, `\n\n${langRule}\n`, 'utf8');
+        console.log('  + appended language rule to AGENTS.md');
+      } else {
+        fs.writeFileSync(agentsPath, `${langRule}\n`, 'utf8');
+        console.log('  + created AGENTS.md with language rule');
+      }
+    } else {
+      console.log('  - language rule already present in AGENTS.md / CLAUDE.md');
+    }
+  }
+
   console.log('[pack-run] Done.');
 } else if (action === 'pack-rm') {
   const id = args[0];
