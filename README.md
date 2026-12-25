@@ -11,6 +11,9 @@ Kho skills cá nhân được phân nhóm theo **chức năng** (`<nhóm>/<skill
 | `idea-check` | `productivity/` | Tự xây (chắt lọc) | Khơi thông, mô hình hóa & phản biện ý tưởng đa lĩnh vực (`idea` / `grill`) kết hợp Vault (`Principles Gate`) + Web/Research mới nhất |
 | `repo-study` | `productivity/` | Tự xây | Quét nhanh và học 1 repo qua hỏi đáp từng vòng, đối chiếu `vault`/`skills` và chốt `KEEP / SKIP` |
 | `grill-me` | `productivity/` | Vay mượn (`sources.json`) | Phỏng vấn nhanh theo Design Tree + Frontier (`➡️ Đề xuất`) để chốt sạch kế hoạch/thiết kế trước khi làm |
+| `reframe` | `productivity/` | Vay mượn (`sources.json`) | Gọi đúng thuật ngữ chuyên gia, mượn góc nhìn ngành lân cận và viết lại mô tả bằng từ vựng chuẩn |
+| `sharpen` | `productivity/` | Vay mượn (`sources.json`) | Đào sâu đề bài/prompt cấp chuyên gia (sâu hơn, không to hơn) trước khi giao việc |
+| `unslop` | `productivity/` | Vay mượn (`sources.json`) | Cắt sạch mùi "văn AI" khỏi bài viết, tài liệu, email và nội dung marketing |
 | `marketing` | `business/` | Tự xây | Bộ tài liệu & nguyên lý marketing (offer, định giá, lead magnet, nội dung, chuyển đổi) |
 
 ## Quy ước mở rộng
