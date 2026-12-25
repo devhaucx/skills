@@ -40,10 +40,24 @@
         "audit"
       ],
       "note": "Soi an toàn AI agent skills & MCP trước khi cài (prompt injection, tool poisoning, trigger risk)"
+    },
+    "claude-bughunter": {
+      "remote": "https://github.com/elementalsouls/Claude-BugHunter.git",
+      "branch": "main",
+      "commit": "",
+      "local_path": "",
+      "skills_root": "skills",
+      "domains": [
+        "security",
+        "bug-bounty",
+        "redteam",
+        "hunt"
+      ],
+      "note": "Bộ skill bug bounty / red-team / săn lỗ hổng theo stack (web, API, cloud, Next.js, Node, mobile, Web3)"
     }
   },
   "flows": {
-    "project-setup": [
+    "dev-setup": [
       {
         "source": "cloudflare-security-audit",
         "skills": [
@@ -57,6 +71,22 @@
           "modern-web-guidance"
         ],
         "role": "Chuẩn HTML/CSS/JS, UI, hiệu năng & accessibility cho frontend"
+      }
+    ],
+    "security-setup": [
+      {
+        "source": "cloudflare-security-audit",
+        "skills": [
+          "security-audit"
+        ],
+        "role": "Audit bảo mật mã nguồn & diff review"
+      },
+      {
+        "source": "claude-bughunter",
+        "skills": [
+          "*"
+        ],
+        "role": "Săn lỗ hổng & bug bounty theo stack"
       }
     ],
     "skill-vetting": [

@@ -2,7 +2,7 @@
 /**
  * skill-manager CLI helper
  * Usage:
- *   node manage.js pack-run [flow=project-setup] [--target <dir>]
+ *   node manage.js pack-run [flow=dev-setup] [--target <dir>]
  *   node manage.js pack-rm <id>
  *   node manage.js keep-sync
  *   node manage.js keep-rm <id>
@@ -89,7 +89,7 @@ if (action === 'pack-run') {
     process.exit(1);
   }
 
-  const flowName = args.find((a) => !a.startsWith('--')) || 'project-setup';
+  const flowName = args.find((a) => !a.startsWith('--')) || 'dev-setup';
   const flowItems = packs.flows?.[flowName];
   if (!flowItems) {
     console.error(`[!] Flow not found: ${flowName}. Available: ${Object.keys(packs.flows || {}).join(', ')}`);
@@ -154,8 +154,8 @@ if (action === 'pack-run') {
     }
   }
 
-  // Ensure Vietnamese output rule exists when running project-setup
-  if (flowName === 'project-setup') {
+  // Ensure Vietnamese output rule exists when running dev-setup
+  if (flowName === 'dev-setup') {
     const langRule = [
       '## Ngôn ngữ',
       '- Luôn trả lời và xuất mọi tài liệu (kể cả khi dùng skill/nguồn tiếng Anh) bằng **tiếng Việt** ngắn gọn, tự nhiên.',
