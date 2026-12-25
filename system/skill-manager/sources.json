@@ -1,0 +1,19 @@
+{
+  "cache_dir": "/tmp/skill-cache",
+  "sources": {
+    "mattpocock-skills": {
+      "remote": "https://github.com/mattpocock/skills.git",
+      "branch": "main",
+      "local_path": "/home/hau-cx/dev/mine/devground/skills",
+      "last_commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "last_checked": "2026-12-25",
+      "skills": [
+        "productivity/grill-me"
+      ],
+      "note": "Phỏng vấn theo Design Tree + Frontier để làm rõ nhanh kế hoạch/thiết kế"
+    }
+  },
+  "flows": {
+    "migrate": []
+  }
+}

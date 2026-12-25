@@ -4,6 +4,7 @@
     "cloudflare-security-audit": {
       "remote": "https://github.com/cloudflare/security-audit-skill.git",
       "branch": "main",
+      "commit": "",
       "local_path": "",
       "skills_root": "skills",
       "domains": ["security", "audit"],
@@ -12,6 +13,7 @@
     "modern-web-guidance": {
       "remote": "https://github.com/GoogleChrome/modern-web-guidance.git",
       "branch": "main",
+      "commit": "",
       "local_path": "",
       "skills_root": "skills",
       "domains": ["web", "frontend", "ui", "performance"],
@@ -20,6 +22,7 @@
     "chrome-devtools-mcp": {
       "remote": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
       "branch": "main",
+      "commit": "",
       "local_path": "",
       "skills_root": "skills",
       "domains": ["devtools", "browser", "debug", "performance"],

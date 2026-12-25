@@ -1,28 +1,18 @@
 # Skills
 
-Kho tổng quản lý toàn bộ các bộ kỹ năng (skills) dùng chung cho AI agents (Claude Code, Cursor, Gemini CLI, Antigravity, v.v.).
+Kho skills cá nhân được phân nhóm theo **chức năng** (`<nhóm>/<skill>`). Mọi skill vay mượn cần theo dõi cập nhật upstream đều được đăng ký trong `system/skill-manager/sources.json`; các bộ mượn tạm theo project nằm trong `system/skill-manager/packs.json`.
 
-## Danh sách skills
+## Bản đồ Skills
 
-| Skill | Mô tả |
-|---|---|
-| **[memory-vault](memory-vault/)** | Hệ thống bộ nhớ Obsidian 3 lớp (`_raw/`, `concepts/`, `entities/`, `references/`, `synthesis/`, `log.md`), `CLAUDE.md`, `VAULT-INDEX.md`, `Active Priorities`, `Daily Notes`, Zero-Inbox Auto-Capture và 3 Job (`WIKI-INGEST`, `WIKI-QUERY`, `WIKI-LINT`). |
-| **[marketing](marketing/)** | Bộ playbook marketing thực chiến: 35 nguyên lý cốt lõi, phễu bán hàng, copywriting + swipe file, sales letter 12 bước, email, Facebook Ads, lead magnets, content và analytics. |
-| **[skill-manager](skill-manager/)** | Quản lý toàn bộ vòng đời skills: `migrate` (chuyển đổi lâu dài), `sync` (loop cập nhật qua `sources.json`), và `project-setup` (nạp tạm bản mới nhất qua `packs.json`, kèm đánh giá repo mới). |
-| **[repo-study](repo-study/)** | Phân tích và học nhanh 1 repo qua hỏi đáp từng vòng (`vault`, `skills`, `general`), đối chiếu với kho hiện có trước khi chuyển sang `memory-vault` hoặc `skill-manager`. |
-| **[idea-check](idea-check/)** | Đánh giá & phản biện ý tưởng/dự án dựa trên vault + web search mới nhất (`idea`: kiểm tra nhanh `GO/MAYBE/DROP`; `grill`: chất vấn sâu + `Kill/Success Line`). |
+| Skill | Nhóm | Xuất xứ | Tác dụng |
+| :--- | :--- | :--- | :--- |
+| `memory-vault` | `system/` | Tự xây | Kho bộ nhớ Obsidian 3 lớp (`_raw/`, tri thức biên dịch, `log.md`) với 3 lệnh `WIKI-INGEST`, `WIKI-QUERY`, `WIKI-LINT` |
+| `skill-manager` | `system/` | Tự xây | Quản lý vòng đời skills (`pack` mượn tạm bản mới nhất · `keep` giữ lâu dài & đồng bộ 1 lượt) qua `scripts/manage.js` |
+| `idea-check` | `productivity/` | Tự xây (chắt lọc) | Khơi thông, mô hình hóa & phản biện ý tưởng đa lĩnh vực (`idea` / `grill`) kết hợp Vault (`Principles Gate`) + Web/Research mới nhất |
+| `repo-study` | `productivity/` | Tự xây | Quét nhanh và học 1 repo qua hỏi đáp từng vòng, đối chiếu `vault`/`skills` và chốt `KEEP / SKIP` |
+| `grill-me` | `productivity/` | Vay mượn (`sources.json`) | Phỏng vấn nhanh theo Design Tree + Frontier (`➡️ Đề xuất`) để chốt sạch kế hoạch/thiết kế trước khi làm |
+| `marketing` | `business/` | Tự xây | Bộ tài liệu & nguyên lý marketing (offer, định giá, lead magnet, nội dung, chuyển đổi) |
 
-## Cấu trúc chuẩn khi thêm skill mới
-
-```text
-skills/
-├── README.md
-└── <ten-skill>/
-    ├── SKILL.md        # Điểm vào chuẩn (frontmatter name + description)
-    ├── README.md       # Hướng dẫn ngắn cho người dùng
-    └── templates/      # (Tùy chọn) Các file mẫu đi kèm
-```
-
-## Cách sử dụng
-- Trỏ agent tới `<ten-skill>/SKILL.md`, hoặc symlink thư mục skill vào `~/.claude/skills/`, `~/.agents/skills/`, hoặc `.agents/skills/` của dự án.
-- Dữ liệu cá nhân (ví dụ vault Obsidian) **không** lưu trong repo này — luôn tách riêng ở repo dữ liệu (như `/home/hau-cx/dev/mine/brain`).
+## Quy ước mở rộng
+- Thêm lĩnh vực mới (ví dụ `dev/`, `finance/`, `content/`) ngang hàng với `system/`, `productivity/`, `business/`.
+- Cập nhật bảng trên và `system/skill-manager/sources.json` (nếu là skill vay mượn) khi thêm hoặc gỡ skill.

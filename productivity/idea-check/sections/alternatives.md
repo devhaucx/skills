@@ -22,4 +22,4 @@ PHƯƠNG ÁN A: [Tên]
 
 ## Kết thúc
 - Ghi **ĐỀ XUẤT:** chọn [X] vì [một dòng gắn với mục tiêu người dùng đã nêu].
-- **Dừng.** Không chốt `Kill / Success Line`, không ghi vault, không viết memo cho tới khi người dùng trả lời, kể cả khi một phương án rõ ràng vượt trội. Viết đề xuất rồi chạy tiếp là lỗi mà cổng này sinh ra để chặn.
+- **Dừng** chờ người dùng chọn trước khi chốt `Kill / Success Line`, ghi vault hoặc viết memo — kể cả khi một phương án vượt trội rõ ràng.

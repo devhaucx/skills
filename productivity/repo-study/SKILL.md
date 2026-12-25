@@ -15,7 +15,7 @@ Phân tích 1 repo qua đối thoại ngắn, từng vòng — giúp nắm đún
   - `general` — nắm nhanh bài toán, kiến trúc lõi và các ý tưởng đáng chú ý.
 
 ## Nguyên tắc
-- **Khảo sát bằng bằng chứng:** đọc README, cấu trúc thư mục và các file lõi thực tế trước khi nhận xét; chỉ trích xuất thông tin đã kiểm chứng trong phiên.
+- **Khảo sát bằng bằng chứng:** đọc README, cấu trúc thư mục và file lõi thực tế trước khi nhận xét; trích dẫn kèm đường dẫn file đã đọc. Với **repo lớn/nhiều file**, giao bước quét cấu trúc cho sub-agent đọc ở context riêng để giữ sạch phiên chính.
 - **Giữ nhịp gọn (Clean Terse):** đáp án trước → lý do ngắn → bước tiếp. Không đổ tường chữ; giữ nguyên đường dẫn, lệnh và tên kỹ thuật.
 - **Đi theo từng vòng:** mỗi lượt chỉ đưa **2–3 hướng/câu hỏi gợi mở** để người dùng chọn nhánh muốn đào sâu, rồi chờ phản hồi.
 
@@ -23,10 +23,11 @@ Phân tích 1 repo qua đối thoại ngắn, từng vòng — giúp nắm đún
 
 ### Bước 1 — Quét nhanh & tóm tắt lõi
 1. Đọc cấu trúc top-level, `README.md` (hoặc `SKILL.md`), và 1–2 file cốt lõi.
-2. Trình bày ngắn trong **≤ 8 dòng**:
+2. Trình bày ngắn trong **≤ 9 dòng**:
    - **Bài toán repo giải quyết**
-   - **Kiến trúc / cơ chế lõi**
+   - **Kiến trúc / cơ chế lõi** (kèm đường dẫn file chính)
    - **2–3 điểm mới hoặc hay nhất**
+   - **Trade-off / Giới hạn:** điểm yếu, phụ thuộc hạ tầng hoặc chỗ over-engineered (không tin quảng cáo README)
    - *(Nếu mode là `vault` hoặc `skills`)* **So sánh nhanh với kho hiện có:** trùng gì · mới gì · đáng chú ý gì.
 
 ### Bước 2 — Vòng hỏi đáp đào sâu (lặp cho tới khi người dùng chốt)
@@ -37,9 +38,9 @@ Phân tích 1 repo qua đối thoại ngắn, từng vòng — giúp nắm đún
 
 Chờ người dùng chọn/hỏi tiếp rồi mới đọc sâu đúng phần được chọn.
 
-### Bước 3 — Chốt & chuyển tiếp (khi người dùng dừng)
-Hỏi gọn 1 dòng hướng xử lý tiếp theo:
-- Mode `vault` → chuyển phần cốt lõi sang **`memory-vault` (`WIKI-INGEST`)** (chỉ chắt lọc điều quan trọng, không chép nguyên đoạn hỏi đáp).
+### Bước 3 — Chốt `KEEP / SKIP` & chuyển tiếp (khi người dùng dừng)
+Chốt gọn 2 dòng **Lấy gì (`KEEP`)** và **Bỏ gì (`SKIP`)**, rồi hỏi 1 dòng hướng xử lý tiếp theo:
+- Mode `vault` → chuyển phần `KEEP` sang **`memory-vault` (`WIKI-INGEST`)** (không chép nguyên đoạn hỏi đáp).
 - Mode `skills` → chuyển sang **`skill-manager`** (`keep add` hoặc `pack add`).
 - Không lấy gì → dừng và dọn `/tmp/skill-cache/<id>` nếu đã clone tạm.
 
