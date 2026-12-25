@@ -17,6 +17,7 @@ Kho skills cá nhân được phân nhóm theo **chức năng** (`<nhóm>/<skill
 | `marketing` | `business/` | Tự xây | Bộ tài liệu & nguyên lý marketing (offer, định giá, lead magnet, nội dung, chuyển đổi) |
 | `ship-judge` | `dev/` | Tự xây (chắt lọc) | Kiểm định độc lập trước khi ship: Judge + triage bằng bằng chứng, Stranger Test từ bản sạch, Cut Plan khi gấp deadline |
 | `law-check` | `dev/` | Tự xây (chắt lọc) | Kiểm tra tuân thủ pháp luật mới nhất theo quốc gia (`vi/`) cho repo/website/mobile app, kèm cơ chế tự kiểm chứng độ mới nguồn luật |
+| `code-review` | `dev/` | Vay mượn (`sources.json`) | Review diff/PR hoặc audit repo theo rủi ro thực tế (caller ngoài diff, expected load, finding 4 phần) + quét sổ nợ `shortcut:` |
 
 ## Quy ước mở rộng
 - Thêm lĩnh vực mới (ví dụ `finance/`, `content/`) ngang hàng với `system/`, `productivity/`, `business/`, `dev/`.

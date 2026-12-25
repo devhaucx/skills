@@ -24,6 +24,17 @@
         "productivity/unslop"
       ],
       "note": "Bộ 3 skill tư duy & viết gọn: reframe (thuật ngữ chuyên gia), sharpen (đào sâu đề bài), unslop (cắt văn AI)"
+    },
+    "dietrichgebert-ponytail": {
+      "remote": "https://github.com/DietrichGebert/ponytail.git",
+      "branch": "main",
+      "local_path": "",
+      "last_commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "last_checked": "2026-12-25",
+      "skills": [
+        "dev/code-review"
+      ],
+      "note": "Chắt lọc review/audit 4 phần (kiểm tra ngoài diff, expected load) + sổ nợ shortcut:"
     }
   },
   "flows": {
