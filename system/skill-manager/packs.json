@@ -7,7 +7,10 @@
       "commit": "",
       "local_path": "",
       "skills_root": "skills",
-      "domains": ["security", "audit"],
+      "domains": [
+        "security",
+        "audit"
+      ],
       "note": "Review bảo mật mã nguồn, API, diff review và audit 6 pha"
     },
     "modern-web-guidance": {
@@ -16,17 +19,13 @@
       "commit": "",
       "local_path": "",
       "skills_root": "skills",
-      "domains": ["web", "frontend", "ui", "performance"],
+      "domains": [
+        "web",
+        "frontend",
+        "ui",
+        "performance"
+      ],
       "note": "Chuẩn HTML/CSS/JS hiện đại, CWV, accessibility (chạy qua npx modern-web-guidance@latest)"
-    },
-    "chrome-devtools-mcp": {
-      "remote": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
-      "branch": "main",
-      "commit": "",
-      "local_path": "",
-      "skills_root": "skills",
-      "domains": ["devtools", "browser", "debug", "performance"],
-      "note": "Debug trình duyệt thật qua Chrome DevTools MCP/CLI (LCP, a11y, cookie, memory leak)"
     },
     "nvidia-skillspector": {
       "remote": "https://github.com/NVIDIA/SkillSpector.git",
@@ -34,7 +33,12 @@
       "commit": "",
       "local_path": "",
       "skills_root": "skills",
-      "domains": ["security", "skills", "mcp", "audit"],
+      "domains": [
+        "security",
+        "skills",
+        "mcp",
+        "audit"
+      ],
       "note": "Soi an toàn AI agent skills & MCP trước khi cài (prompt injection, tool poisoning, trigger risk)"
     }
   },
@@ -42,24 +46,25 @@
     "project-setup": [
       {
         "source": "cloudflare-security-audit",
-        "skills": ["security-audit"],
+        "skills": [
+          "security-audit"
+        ],
         "role": "Rà soát bảo mật & trust boundary cho codebase"
       },
       {
         "source": "modern-web-guidance",
-        "skills": ["modern-web-guidance"],
+        "skills": [
+          "modern-web-guidance"
+        ],
         "role": "Chuẩn HTML/CSS/JS, UI, hiệu năng & accessibility cho frontend"
-      },
-      {
-        "source": "chrome-devtools-mcp",
-        "skills": ["*"],
-        "role": "Debug & đo hiệu năng trên trình duyệt thật qua Chrome DevTools MCP/CLI"
       }
     ],
     "skill-vetting": [
       {
         "source": "nvidia-skillspector",
-        "skills": ["skill-inspector"],
+        "skills": [
+          "skill-inspector"
+        ],
         "role": "Kiểm duyệt bảo mật skill & MCP lạ trước khi cài (APPROVE / CAUTION / REJECT)"
       }
     ]
