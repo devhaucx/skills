@@ -68,6 +68,20 @@
         "review"
       ],
       "note": "112 checklist UI/UX offline từ checklist.design (audit & critique cho web, mobile, flow, design system)"
+    },
+    "cloudflare-skills": {
+      "remote": "https://github.com/cloudflare/skills.git",
+      "branch": "main",
+      "commit": "",
+      "local_path": "",
+      "skills_root": "skills",
+      "domains": [
+        "cloudflare",
+        "workers",
+        "wrangler",
+        "deploy"
+      ],
+      "note": "Bộ skill chính thức từ Cloudflare (Workers, Wrangler, KV, D1, R2, Agents)"
     }
   },
   "flows": {
@@ -119,6 +133,15 @@
           "checklist-design"
         ],
         "role": "Kiểm tra độ đầy đủ UI/UX theo 112 checklist từ checklist.design (audit & critique)"
+      }
+    ],
+    "cloudflare-setup": [
+      {
+        "source": "cloudflare-skills",
+        "skills": [
+          "*"
+        ],
+        "role": "Setup, cấu hình và deploy Cloudflare Workers / Wrangler"
       }
     ]
   }
