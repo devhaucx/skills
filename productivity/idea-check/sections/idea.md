@@ -14,7 +14,10 @@ Hỏi một câu (nếu chưa rõ): *"Bạn làm cái này để kiếm tiền, 
 3. **Đường nhanh nhất để có thứ dùng được, cầm được hoặc chia sẻ được?**
 4. **Thứ gần nhất đã tồn tại là gì, và của bạn khác ở đâu?**
 
-**Mở rộng góc nhìn:** trước khi sang mô hình hóa, gọi tên năng lực cốt lõi của ý tưởng và hỏi nó còn mở ra gì ngoài mục đích ban đầu (dùng cho bối cảnh khác, kết hợp với hoạt động khác).
+**Mở rộng góc nhìn:** trước khi sang mô hình hóa, gọi tên năng lực cốt lõi của ý tưởng và tung nhanh 3 góc sắc để người dùng phản ứng *(bỏ góc không hợp kèm 1 dòng lý do)*:
+- **Contrarian:** giả định phổ biến nào có thể sai ở đây?
+- **What They Missed:** hệ quả bậc 2 hoặc khoảng trống bị bỏ quên.
+- **Data / Evidence:** bằng chứng/benchmark nào cần tìm để chứng minh (đánh dấu `[cần tra cứu]` nếu chưa search).
 
 ## Bước 2 — Mô hình hóa nhanh
 Đọc [modeling.md](modeling.md) và chạy gọn 3 việc:

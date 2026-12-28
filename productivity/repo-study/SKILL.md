@@ -16,7 +16,7 @@ Phân tích 1 repo qua đối thoại ngắn, từng vòng — giúp nắm đún
 
 ## Nguyên tắc
 - **Học theo 2 lượt (không trả lời vội):**
-  1. **Lượt 1 — Bản đồ:** đọc cây thư mục, `README.md`, `SKILL.md` (nếu có) và danh mục tài liệu (`docs/`, `references/`, `sources/`, `skills/*/SKILL.md`...) để nắm toàn bộ phạm vi.
+  1. **Lượt 1 — Bản đồ:** đọc cây thư mục, `README.md`, `SKILL.md` (nếu có) và danh mục tài liệu (`docs/`, `references/`, `sources/`, `skills/*/SKILL.md`...) để nắm toàn bộ phạm vi. *(Repo quá mỏng/chỉ có 1 file: tóm tắt thẳng 3–5 dòng thay vì ép đủ mục.)*
   2. **Lượt 2 — Đọc chuyên sâu chức năng:** đọc kỹ mọi file mô tả **chức năng hay, cơ chế, nguồn dữ liệu, quy trình và giới hạn** trước khi kết luận. **Không sa đà đọc code triển khai** trừ khi người dùng yêu cầu riêng. Với **repo lớn/nhiều file**, giao sub-agent đọc theo từng nhóm ở context riêng rồi gom kết quả về.
 - **Tiêu chuẩn lọc bền vững (Future-proof):** ưu tiên giữ lại các cơ chế **review độc lập, làm rõ vấn đề, phát hiện điểm mù và kiểm chứng thật** (giá trị lâu dài dù model mạnh lên). Bỏ qua hoặc hạ ưu tiên các hướng dẫn *"cách code chi tiết"* hay hạ tầng nặng dễ lỗi thời.
 - **Giữ nhịp gọn (Clean Terse):** đáp án trước → lý do ngắn → bước tiếp. Đủ ý, không bỏ sót chức năng quan trọng; giữ nguyên đường dẫn và tên kỹ thuật.

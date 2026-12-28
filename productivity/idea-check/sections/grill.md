@@ -34,6 +34,11 @@ Hỏi từng câu ngắn, chờ trả lời thật, **khớp đúng loại sản
 3. **Mức độ nghiêm túc:** sẵn sàng bỏ bao nhiêu thời gian và tiền? Thứ gì **cố tình bỏ ra ngoài (`NOT in scope`)** ở giai đoạn 1?
 4. **Sơ đồ ASCII 1 màn hình (5–8 dòng):** vẽ luồng vận hành/hệ thống có kèm nhánh lỗi chính từ mục 2 để chốt mô hình trước khi chọn phương án.
 
+## Bước 4.5 — Hội đồng 5 góc nhìn *(tùy chọn, chạy khi quyết định lớn hoặc người dùng yêu cầu)*
+- Triệu tập 5 vai mặc định (`Operator` · `Skeptic` · `Visionary` · `Customer Advocate` · `Finance Mind`; cho phép thêm/đổi chuyên gia như *Pháp lý, Bảo mật, Marketing, Vận hành xưởng*).
+- **Mỗi vai 2–3 câu**, bắt buộc chọn lập trường rõ (`Làm / Không / Có điều kiện`), có ít nhất **1 pha phản biện chéo** giữa 2 vai mâu thuẫn. Nếu cả 5 đồng thuận tuyệt đối → cắm cờ *"Đồng thuận hiếm — có thể chung điểm mù về [X]"*.
+- Mở đầu gọn 4 dòng: **`Vote`** · **`Consensus`** · **`Most Weighted Lens`** (1–2 vai nặng ký nhất) · **`Key Condition`** (điều kiện sống còn).
+
 ## Bước 5 — Phương án
 Chạy [alternatives.md](alternatives.md) và **dừng chờ người dùng chọn**.
 

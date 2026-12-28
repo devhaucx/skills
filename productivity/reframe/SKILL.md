@@ -18,3 +18,5 @@ Nếu mô tả hiện tại có thể là hơn một bài toán, trước tiên 
 2. **2–3 lĩnh vực lân cận** đã giải bài toán cùng hình dạng dưới tên khác: phần nào áp dụng sang được, chỗ nào phép so sánh bị gãy, và thuật ngữ nào đáng mang về.
 3. **Điểm mù:** gọi tên những thứ bạn chưa nhắc tới nhưng cần quan tâm.
 4. **Viết lại mô tả của bạn** bằng bộ thuật ngữ mới, ngắn gọn, không thêm chữ thừa.
+
+*(Ranh giới: chỉ chuẩn hóa thuật ngữ và khung nhìn; cần phản biện kinh doanh/thẩm định ý tưởng thì chuyển sang `idea-check`.)*

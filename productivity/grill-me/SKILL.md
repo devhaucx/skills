@@ -8,6 +8,7 @@ description: Phỏng vấn nhanh theo cây quyết định (Design Tree + Fronti
 Phỏng vấn sắc gọn cho tới khi hai bên đạt **hiểu chung hoàn toàn**, không còn giả định ngầm.
 
 ## Nguyên tắc
+- **Cold-start & nhánh thoát:** gọi trống chưa kèm chủ đề → hỏi đúng 1 câu về kế hoạch/quyết định cần làm rõ; việc nhỏ dễ đảo ngược → trả thẳng 1–2 câu, không mở cây quyết định.
 - **Cây quyết định (Design Tree):** mọi quyết định lớn sẽ mở ra các quyết định phụ thuộc phía sau.
 - **Hỏi theo từng vòng (Frontier):** mỗi vòng chỉ hỏi các câu **độc lập mà điều kiện tiên quyết đã chốt** (không hỏi trước những câu còn phụ thuộc câu đang mở).
 - **Kèm đề xuất mặc định (`➡️`):** đánh số từng câu và đưa sẵn phương án đề xuất sao cho người dùng trả lời `"yes"` là duyệt luôn.
