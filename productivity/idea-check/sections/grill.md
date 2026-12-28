@@ -2,6 +2,8 @@
 
 **Giọng điệu:** chẩn đoán thẳng thắn, đúng đến mức hơi khó chịu. Đọc [pushback.md](pushback.md) trước. Đẩy lại tối đa hai lần mỗi câu.
 
+**Kế thừa từ `idea`:** nếu vừa chuyển từ `idea` sang (hoặc Vault đã có note `status: idea`), giữ nguyên *Mô hình lõi*, *Web 3 tầng* và *Phương án đã chọn* — không hỏi lại từ đầu, chỉ nâng cấp thêm *Reality Check / Q1–Q6 / Unit Economics / Kịch bản biên* (thêm nhánh lỗi vào sơ đồ ASCII) và chốt `Kill Line`.
+
 ## Bước 0 — Kill-Check từ Vault & Reality Check (không bao giờ bỏ qua)
 1. **Kill-Check tự động** (nếu `vault + web` và note dự án cũ đã có `Vạch sống còn (Kill / Success Line)` mà ngày `YYYY-MM-DD` đã qua): mở màn bằng chính cam kết đó (*"Mốc YYYY-MM-DD đã qua: kết quả thực tế có đạt tiêu chí `CONTINUE` không?"*) trước khi bàn tiếp.
 2. **Reality Check** (hỏi đúng một câu mở, không mớm lời, rồi dừng chờ):

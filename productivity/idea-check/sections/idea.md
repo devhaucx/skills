@@ -64,4 +64,4 @@ Sau khi người dùng chọn phương án, ≤ 12 dòng:
 - **Kết luận:** **`GO`** (đáng thử ngay) · **`MAYBE`** (cần kiểm chứng thêm một điểm, nêu điểm nào) · **`DROP`** (không đáng làm, nêu lý do).
 - **Việc làm ngay:** đúng một việc nhỏ nhất (1–2 ngày) kèm một ngày và một con số kiểm chứng.
 
-Rồi chuyển sang [vault-output.md](vault-output.md) nếu `vault + web` và người dùng muốn lưu. Nếu Reality Check cho thấy chưa có gì thật mà người dùng muốn đi tiếp theo hướng khác, chuyển sang [pivot.md](pivot.md).
+Nếu kết luận **`GO`** và người dùng muốn thẩm định sâu trước khi triển khai, gợi ý 1 dòng: *"Gõ `grill` để kế thừa mô hình vừa chốt và soi tiếp Kịch bản biên + `Kill Line`."* Rồi chuyển sang [vault-output.md](vault-output.md) nếu `vault + web` và người dùng muốn lưu. Nếu Reality Check cho thấy chưa có gì thật mà người dùng muốn đi tiếp theo hướng khác, chuyển sang [pivot.md](pivot.md).
