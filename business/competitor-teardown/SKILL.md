@@ -10,7 +10,7 @@ Phân tích cách đối thủ tăng trưởng và xây hồ sơ cạnh tranh d�
 ## 1. Thu thập dữ liệu công khai (`teardown.mjs`)
 Chạy script không tham số để xem đủ 22 subcommands (gom `site`, `stack`, `history`, `hero`, `sitemap-growth`, `dns`, `subdomains`, `ads`, `detect`, `shopify`, `experiments`, `reviews`, `jobs`, `moves`, `diff`, ...):
 ```bash
-node /home/hau-cx/dev/mine/skills/business/competitor-teardown/scripts/teardown.mjs
+node ~/.agents/skills/competitor-teardown/scripts/teardown.mjs
 ```
 *(Các lệnh `filings`, `cfpb`, `fdic` chỉ áp dụng cho doanh nghiệp/tài chính Mỹ.)*
 

@@ -14,7 +14,7 @@ Giúp sản phẩm/website không chỉ được AI **tìm thấy** mà còn đ�
 ## 2. Audit AI Crawler (dùng script thật)
 Chạy script zero-dep (Node 18+) tại [scripts/check-ai-crawlers.mjs](scripts/check-ai-crawlers.mjs) — không đoán bằng mắt:
 ```bash
-node /home/hau-cx/dev/mine/skills/business/ai-seo/scripts/check-ai-crawlers.mjs https://example.com --probe
+node ~/.agents/skills/ai-seo/scripts/check-ai-crawlers.mjs https://example.com --probe
 ```
 Phân tách rõ **4 nhóm bot** khi quyết định `Allow / Disallow` (không dùng allowlist hẹp kẻo chặn nhầm crawler mới; **cấm gộp chung** `GPTBot` với `OAI-SearchBot`, `ClaudeBot` với `Claude-SearchBot`, `Google-Extended` với `Googlebot`, `Applebot-Extended` với `Applebot`):
 - **Search discovery:** `OAI-SearchBot`, `Claude-SearchBot`, `PerplexityBot`, `meta-webindexer`, `Googlebot`, `Bingbot`.

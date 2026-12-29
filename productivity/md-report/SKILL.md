@@ -13,7 +13,7 @@ Biến file `.md` (báo cáo số liệu, audit, tổng hợp nghiên cứu) th�
    - Quét nhanh file `.md` — nếu có API key, token, mật khẩu, email/SĐT khách hàng hoặc dữ liệu nội bộ, **cảnh báo và hỏi xác nhận** trước khi mở tunnel.
 2. **Xuất file HTML:**
    ```bash
-   node /home/hau-cx/dev/mine/skills/productivity/md-report/scripts/md-to-html.mjs <input.md> -o <out.html>
+   node ~/.agents/skills/md-report/scripts/md-to-html.mjs <input.md> -o <out.html>
    ```
    - Hỗ trợ frontmatter (`title`, `subtitle`, `date`, `author`), bảng (cuộn ngang + click tiêu đề để sắp xếp), code block (nút Copy), callout (`> [!NOTE|TIP|IMPORTANT|WARNING|CAUTION]`), checklist (`- [x]`), mục lục tự động, nút In/PDF và sáng/tối.
    - Đã escape HTML & lọc URL `javascript:` / `data:` để an toàn khi mở trình duyệt.
@@ -21,7 +21,7 @@ Biến file `.md` (báo cáo số liệu, audit, tổng hợp nghiên cứu) th�
    - Kiểm tra `command -v cloudflared`. Nếu chưa cài, báo người dùng tự cài *(vd. Linux binary chính thức / `brew install cloudflared`)* — không tự cài ngầm khi chưa được duyệt, vẫn trả về file HTML cục bộ.
    - Khi đã có `cloudflared`, chạy:
      ```bash
-     node /home/hau-cx/dev/mine/skills/productivity/md-report/scripts/md-to-html.mjs <input.md> -o <out.html> --share
+     node ~/.agents/skills/md-report/scripts/md-to-html.mjs <input.md> -o <out.html> --share
      ```
      *(Script mở HTTP server nội bộ trên `127.0.0.1` cổng ngẫu nhiên, **chỉ phục vụ đúng 1 file HTML đã sinh** — không lộ thư mục gốc hay file khác trên máy.)*
 4. **Bàn giao gọn & cách tắt tunnel:**
