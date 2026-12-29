@@ -4,7 +4,7 @@
     "mattpocock-skills": {
       "remote": "https://github.com/mattpocock/skills.git",
       "branch": "main",
-      "local_path": "/home/hau-cx/dev/mine/devground/skills",
+      "local_path": "/home/hau-cx/dev/mine/refs/mattpocock-skills",
       "last_commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "last_checked": "2026-12-25",
       "skills": [
@@ -16,7 +16,7 @@
     "cursor-pstack": {
       "remote": "https://github.com/cursor/plugins.git",
       "branch": "main",
-      "local_path": "/home/hau-cx/dev/mine/devground/pstack",
+      "local_path": "/home/hau-cx/dev/mine/refs/pstack",
       "last_commit": "3f7f415a493a0d5d42c8a178469f0146e8e7f6a1",
       "last_checked": "2026-12-25",
       "skills": [
