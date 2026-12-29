@@ -8,9 +8,10 @@
       "last_commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "last_checked": "2026-12-25",
       "skills": [
-        "productivity/grill-me"
+        "productivity/grill-me",
+        "productivity/handoff"
       ],
-      "note": "Phỏng vấn theo Design Tree + Frontier để làm rõ nhanh kế hoạch/thiết kế"
+      "note": "Phỏng vấn theo Design Tree + Frontier (grill-me) & đóng gói bản bàn giao phiên an toàn (handoff)"
     },
     "cursor-pstack": {
       "remote": "https://github.com/cursor/plugins.git",

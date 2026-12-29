@@ -280,6 +280,7 @@ if (action === 'pack-run') {
   const targetDirs = [
     path.join(os.homedir(), '.claude', 'skills'),
     path.join(os.homedir(), '.agents', 'skills'),
+    path.join(os.homedir(), '.gemini', 'antigravity-cli', 'skills'),
   ];
   const discovered = findSkillDirs(skillsRepo).filter((rel) => {
     const parts = rel.split(path.sep);
