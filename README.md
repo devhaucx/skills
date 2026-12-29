@@ -33,6 +33,13 @@ Kho skills cá nhân được phân nhóm theo **chức năng** (`<nhóm>/<skill
 | `social-engage` | `content/` | Vay mượn (`sources.json`) | Tương tác thật: 9 kiểu comment, triage reply 6 bucket (`QUESTION → REEL`), DM theo trigger + 2 follow-up (chống spam/ToS) |
 | `visual-prompt` | `content/` | Tự xây (chắt lọc) | Làm rõ ý thiết kế ảnh & video AI (kiểu `grill-me`) → Visual Spec + prompt 6 khóa (tách vai `@image`, khóa màu/chất liệu, camera/lens, negative space, shot sequence) |
 
+## Setup máy mới (1 lệnh)
+Clone repo `devhaucx/skills` rồi chạy:
+```bash
+node system/skill-manager/scripts/manage.js link
+```
+Tự động symlink toàn bộ skills vào `~/.claude/skills`, `~/.agents/skills`, `~/.gemini/antigravity-cli/skills` và symlink `system/GLOBAL-RULES.md` vào `~/.claude/CLAUDE.md`, `~/.agents/AGENTS.md`, `~/.gemini/config/AGENTS.md`.
+
 ## Quy ước mở rộng
 - Thêm lĩnh vực mới (ví dụ `finance/`, `content/`) ngang hàng với `system/`, `productivity/`, `business/`, `dev/`.
 - Cập nhật bảng trên và `system/skill-manager/sources.json` (nếu là skill vay mượn) khi thêm hoặc gỡ skill.

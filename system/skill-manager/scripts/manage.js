@@ -344,11 +344,45 @@ if (action === 'pack-run') {
     }
   }
   console.log(`[link] Done. ${skillMap.size} skill(s) synced.`);
+
+  const globalRulesSrc = path.join(skillsRepo, 'system', 'GLOBAL-RULES.md');
+  if (fs.existsSync(globalRulesSrc)) {
+    const ruleTargets = [
+      path.join(os.homedir(), '.claude', 'CLAUDE.md'),
+      path.join(os.homedir(), '.agents', 'AGENTS.md'),
+      path.join(os.homedir(), '.gemini', 'config', 'AGENTS.md'),
+    ];
+    for (const dest of ruleTargets) {
+      fs.mkdirSync(path.dirname(dest), { recursive: true });
+      let linked = false;
+      try {
+        const st = fs.lstatSync(dest);
+        if (st.isSymbolicLink()) {
+          const cur = path.resolve(path.dirname(dest), fs.readlinkSync(dest));
+          if (cur === globalRulesSrc) {
+            linked = true;
+          } else {
+            fs.unlinkSync(dest);
+          }
+        } else {
+          console.warn(`  [!] Skipping rule ${dest}: non-symlink already exists`);
+          continue;
+        }
+      } catch {
+        // does not exist
+      }
+      if (!linked) {
+        fs.symlinkSync(globalRulesSrc, dest);
+        console.log(`  + linked rule: ${dest} -> ${globalRulesSrc}`);
+      }
+    }
+    console.log('[link] Global rules synced.');
+  }
 } else if (action === 'clean-cache') {
   const packs = loadJson(PACKS_PATH);
   const cacheDir = packs?.cache_dir || '/tmp/skill-cache';
   fs.rmSync(cacheDir, { recursive: true, force: true });
   console.log(`[clean-cache] Removed ${cacheDir}`);
 } else {
-  console.log('Usage: node manage.js [pack-run [flow] [--target <dir>]|pack-rm <id>|keep-sync|keep-rm <id>|list|clean-cache]');
+  console.log('Usage: node manage.js [pack-run [flow] [--target <dir>]|pack-rm <id>|keep-sync|keep-rm <id>|link|list|clean-cache]');
 }
