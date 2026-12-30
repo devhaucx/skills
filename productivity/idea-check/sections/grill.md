@@ -6,7 +6,11 @@
 
 ## Bước 0 — Kill-Check từ Vault & Reality Check (không bao giờ bỏ qua)
 1. **Kill-Check tự động** (nếu `vault + web` và note dự án cũ đã có `Vạch sống còn (Kill / Success Line)` mà ngày `YYYY-MM-DD` đã qua): mở màn bằng chính cam kết đó (*"Mốc YYYY-MM-DD đã qua: kết quả thực tế có đạt tiêu chí `CONTINUE` không?"*) trước khi bàn tiếp.
-2. **Reality Check** (hỏi đúng một câu mở, không mớm lời, rồi dừng chờ):
+2. **Founder Baseline Gate (`Origin & L0 / L1 / L2`):** xác nhận ngắn gọn *(bỏ qua nếu đã có từ `idea` hoặc đề bài)*: ý tưởng bắt nguồn từ đâu/link nào + **vạch xuất phát thực tế**:
+   - **`L0` (chưa tự làm thật):** Cấm sinh task bán hàng/xuống tiền lớn. Bước 1–2 bắt buộc là tự làm thử rẻ nhất (*trồng sống 1 chậu 7–14 ngày · test ví phụ `$10–$20` · dùng thử prototype 3 ngày*). Nếu người dùng đòi nghiên cứu thêm nhiều bài trước khi làm → **chặn lại**, giao 1 bài tập tay `≤ 2 giờ` để nâng lên `L1`.
+   - **`L1` (đã tự làm, chưa có khách):** Bỏ học cơ bản → tập trung Unit Economics + giao thử cho 1–5 người có tên.
+   - **`L2` (đã có người dùng/trả tiền):** Bỏ kiểm chứng sơ khai → đánh thẳng điểm nghẽn mở rộng.
+3. **Reality Check** (hỏi đúng một câu mở, không mớm lời, rồi dừng chờ):
    > *"Đã có một kết quả thật nào chưa: một người trả tiền, hoặc một người tự dùng/đặt thử tuần này mà không cần nhắc? Gọi tên họ."*
 
 - **Bỏ câu này** khi người dùng đã nêu rõ một người và việc họ đã làm hoặc đã trả. "Có người dùng" suông không tính.
@@ -51,7 +55,7 @@ Sau khi người dùng chọn, ghi gọn 5 mục:
 - **`Unresolved`:** điểm còn thiếu dữ liệu cần theo dõi (nếu có).
 - **Việc làm ngay:** đúng một hành động nhỏ nhất, không phải chiến lược.
 - **Gói Handoff theo loại sản phẩm:**
-  - *Phần mềm / App:* tóm gọn **Thực thể lõi + Luồng chính & Kịch bản biên + Phương án chọn + `NOT in scope`** để có thể đưa thẳng vào **`grill-with-docs`** (chốt đặc tả phát triển, ADR & Glossary) mà không phải giải thích lại từ đầu.
-  - *Sản phẩm vật lý / Dịch vụ / Quy trình:* tóm gọn **Bản mẫu đầu tiên (Prototype/Batch 1) + Quy trình làm & giao + Điểm kiểm soát rủi ro/chi phí** để bắt tay triển khai ngay.
+  - *Phần mềm / App (`type: app`):* tóm gọn **Thực thể lõi + Luồng chính & Kịch bản biên + Phương án chọn + `NOT in scope`** để đưa thẳng vào **`grill-with-docs`** ở IDE; đồng thời xuất khối `/p import` (chỉ giữ Goal, Kill Line, Bottleneck & 3–5 mốc validation/launch) cho `flowbot`.
+  - *Sản phẩm vật lý / Dịch vụ / Solo Biz (`type: biz`):* tách cứng lộ trình 3 pha để tránh ngợp từ ngày 1 — **Pha 1 (`idea`/Validate):** 1 mẫu thử + 2 nguồn cung + 5 đơn thật 0đ (**cấm** Web đẹp/Ads/Thuế); **Pha 2 (`launch`):** Đóng gói/Ship + 1 kênh (Page/TikTok) + Content + Ads nhỏ; **Pha 3 (`optimize`/Scale):** Hộ KD/Thuế + Tách tài khoản + Tự động hóa. Xuất khối `/p import` đúng pha hiện tại.
 
 Rồi chuyển sang [vault-output.md](vault-output.md) nếu `vault + web`.

@@ -4,9 +4,13 @@
 
 Luôn hỏi xác nhận trước khi ghi. Chat trả gọn (Clean Terse), nhưng nội dung lưu vào file `.md` phải **đủ ý và ngữ cảnh** để đọc lại sau nhiều tháng vẫn hiểu ngay.
 
-## Chọn đúng vị trí theo `VAULT-INDEX.md`
-- **`idea` (`status: idea`, chưa triển khai chính thức):** lưu vào `00 - Inbox/<slug>.md` (hoặc `04 - Resources/synthesis/<slug>.md` nếu đã chốt phương án rõ).
-- **`grill` (`status: active`, đã chốt triển khai):** Smart Merge vào ghi chú dự án đã có; nếu là dự án mới, đề xuất tạo thư mục dự án theo quy ước `VAULT-INDEX.md`, hỏi xác nhận thêm 1 dòng vào **`Active Priorities.md`** và mục `## Projects` (không tự sửa `VAULT-INDEX.md` nếu chưa được duyệt).
+## Chọn đúng vị trí theo `VAULT-INDEX.md` (chống lưu rác vào `brain`)
+- **`scan`:** **KHÔNG ghi vào `brain`.** Chỉ phân loại trên Google Keep (`GRILL` / `PARK` / `DROP`).
+- **`idea` (`status: idea`, chưa qua `grill`):** **KHÔNG tạo hồ sơ trong `02 - Projects/`** để giữ sạch bản đồ dự án. Chỉ lưu vào `04 - Resources/synthesis/<slug>.md` (hoặc `/ingest`) nếu có **tri thức/nghiên cứu đáng tích lũy lâu dài**.
+- **`grill` (`status: active`, đã chốt `GO` + `Kill Line`):** **Lưu tách 2 file liên kết chéo** (giữ thẻ Telegram gọn mà không mất bối cảnh gốc):
+  1. `02 - Projects/<slug>.md` — **Thẻ điều hành** (dùng khối `Title: ... / Origin: ... / Baseline: ... / Goal / Kill Line / Bottleneck / Next Steps <= 5` trên `flowbot`).
+  2. `02 - Projects/dossiers/<slug>-grill.md` — **Hồ sơ Grill đầy đủ** (lưu nguyên vẹn Origin, Baseline `L0/L1/L2`, Web 3 tầng + URL, Panel 5 góc nhìn, Unit Economics, kịch bản biên, lý do chọn/loại phương án; link ngược `[[<slug>]]` và được link từ `<slug>.md` qua `[[<slug>-grill]]`).
+  - Cân nhắc thêm 1 dòng vào **`Active Priorities.md`** nếu là Main Quest.
 - **`DROP`:** chỉ khi người dùng muốn, ghi 2–3 dòng lý do loại bỏ vào `00 - Inbox/` hoặc note cũ để tránh nghĩ lại vòng tròn.
 
 ## Payload tối giản cần lưu

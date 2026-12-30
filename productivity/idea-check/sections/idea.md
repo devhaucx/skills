@@ -2,10 +2,12 @@
 
 **Mục tiêu:** vừa mở rộng ý tưởng để nhìn bao quát, vừa **làm rõ hình hài sản phẩm**, vừa chỉ ra chỗ yếu thật. Cộng tác cởi mở, nhưng mọi câu trả lời đều được đón bằng một nhận xét có lập trường và một câu hỏi khó hơn. Đọc [pushback.md](pushback.md) trước; ở `idea` chỉ đẩy lại **một lần** mỗi câu.
 
-## Bước 0 — Mục tiêu
-Hỏi một câu (nếu chưa rõ): *"Bạn làm cái này để kiếm tiền, làm side project, để học, hay cho vui?"* Quyết định mức soi:
-- **Kiếm tiền / startup:** chạy đủ Bước 3 (có soi nhu cầu và status quo).
-- **Side project / học / vui:** bỏ phần soi nhu cầu thị trường ở Bước 3, giữ "thứ gần nhất đã có" và "cách nhanh nhất có thứ dùng được". Không giết cảm hứng; nếu giữa phiên người dùng chuyển sang khách hàng và doanh thu thì nâng lên mức kiếm tiền.
+## Bước 0 — Mục tiêu & Vạch xuất phát (bỏ câu đề bài đã trả lời)
+Hỏi gọn trong 1 lượt nếu chưa rõ:
+- **Mục tiêu:** *"Bạn làm cái này để kiếm tiền, làm side project, để học, hay cho vui?"* Quyết định mức soi:
+  - **Kiếm tiền / startup:** chạy đủ Bước 3 (có soi nhu cầu và status quo).
+  - **Side project / học / vui:** bỏ phần soi nhu cầu thị trường ở Bước 3, giữ "thứ gần nhất đã có" và "cách nhanh nhất có thứ dùng được". Không giết cảm hứng; nếu giữa phiên người dùng chuyển sang khách hàng và doanh thu thì nâng lên mức kiếm tiền.
+- **Origin & Baseline:** *"Ý này bạn thấy từ đâu (link/trải nghiệm nào + 1 điểm thấy hay)? Hiện bạn ở **`L0`** (chưa tự làm thật), **`L1`** (đã tự làm/bỏ tiền thử), hay **`L2`** (đã có người dùng/trả tiền)?"* *(Không chặn Turn 1 để đòi nghiên cứu trước — chỉ dùng để khóa bước hành động đúng trình độ.)*
 
 ## Bước 1 — Khơi thông + Cảnh dùng cụ thể (mỗi lần một câu, bỏ câu đã có đáp án)
 1. **Bản "whoa" nhất của ý tưởng này là gì?** Điều gì khiến người xem/người cầm trên tay phải thốt lên?
