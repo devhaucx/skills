@@ -15,12 +15,12 @@ Nguồn chuẩn **duy nhất** quy định cách mọi công cụ tương tác v
 | `Active Priorities.md` | Hàng đợi task đang mở duy nhất xuyên dự án | Đọc đầu phiên; chỉ sửa khi chốt/xong việc |
 | `00 - Inbox/` | Hộp thư đến bắt ý nhanh (`/note`) | Create-only từ Telegram/mobile |
 | `01 - Daily Notes/` | Nhật ký cá nhân (`MM - Month YYYY/YYYY-MM-DD.md`) | **Bất biến phần chữ** — chỉ patch frontmatter `dq_*`/`habit_*` hoặc append `## Wins` / `## Session N` |
-| `02 - Projects/<slug>.md` | Trạng thái dự án (`stage: idea\|build\|launch\|optimize\|paused`, `Current State`, `Bottleneck`, `Next Leverage Step`) | Cập nhật qua `/project` hoặc trực tiếp theo khung 6 mục |
+| `02 - Projects/<slug>.md` | Thẻ điều hành dự án (`type: app\|biz`, `stage: idea\|build\|launch\|optimize\|paused`, `Kill Line`, `Bottleneck`, ≤ 5 `Next Steps`, `Completed Log`, `Decisions`, `Weekly Reviews`) + `dossiers/<slug>-{grill,ops}.md` | Cập nhật qua `/project` (`/p`) hoặc trực tiếp |
 | `04 - Resources/_raw/` | Layer 1: nguồn gốc thô | **Bất biến (immutable)** — không sửa/xóa |
 | `04 - Resources/{concepts,entities,references,synthesis}/` | Layer 2: tri thức đã biên dịch | **Smart Merge** vào note cũ trước khi tạo mới |
-| `04 - Resources/Life Config.md` | Single Config (`dq_*`, `habit_*`, `wheel_*`, `energy_profile`) | Nguồn duy nhất cho `/today`, `/checkin`, Daily Note |
-| `04 - Resources/memory.md` | Bộ nhớ toàn cục & gu research (`LIKE / DISLIKE / Conflict Log`) | Nguồn lọc tin `digest.py` và đối chiếu mâu thuẫn |
-| `04 - Resources/insights.md` | Thống kê 14 ngày (`dq_*`, `habit_*`, tỉ lệ 👍/👎) | **Tự sinh bởi `build_insights.py` — KHÔNG sửa tay** |
+| `04 - Resources/Life Config.md` | Single Config (`energy_profile`, mùa 90 ngày, cấu hình Daily Note) | Nguồn cấu hình nhịp năng lượng & lịch mùa |
+| `04 - Resources/memory.md` | Bộ nhớ toàn cục & gu research (`[PH]`/`[CRYPTO]`/`[TECH]` `LIKE / DISLIKE / Conflict Log`) | Nguồn lọc tin `digest.py` và đối chiếu mâu thuẫn |
+| `04 - Resources/insights.md` | Thống kê 14 ngày (tỉ lệ 👍/👎 từ `memory.md`, tiến độ `02 - Projects/` và `Daily Notes` nếu có) | **Tự sinh bởi `build_insights.py` — KHÔNG sửa tay** |
 | `04 - Resources/log.md` | Nhật ký thao tác | **Append-only** |
 
 ## 2. Quy tắc đọc / ghi thống nhất (mọi agent & bot)
@@ -40,7 +40,8 @@ Nguồn chuẩn **duy nhất** quy định cách mọi công cụ tương tác v
 | :--- | :--- |
 | **Antigravity Local / Claude Code / T3 Code** | Dùng symlink global `memory-vault`; chạy đủ `WIKI-INGEST` / `WIKI-QUERY` / `WIKI-LINT` và kiểm tra `python3 .github/scripts/lint_vault.py --root . --strict` trước khi push. |
 | **Antigravity Remote / Cloud** | Đọc bản sync tự động tại `brain/.agents/skills/memory-vault/` (do `.github/workflows/sync-skills.yml` kéo mỗi tuần — **không sửa tay** trong `.agents/skills/`). |
-| **Flowbot (`vault-bot` + Actions)** | `/note` ghi thẳng `00 - Inbox/` kèm `last_edit_source: user`; `/ingest` đẩy `ingest.py` (**Smart Merge**); `/checkin` chỉ patch frontmatter + `## Wins`; `/today` đọc `Active Priorities.md` + `Life Config.md`; `/project` cập nhật `02 - Projects/`; `digest.py` đọc `memory.md` + `digest-sources.json`. |
+| **Flowbot (`vault-bot` + Actions)** | `/note` ghi thẳng `00 - Inbox/` kèm `last_edit_source: user`; `/ingest` đẩy `ingest.py` (**Smart Merge**); `/today` & `/project` (`/p`) đọc/cập nhật `02 - Projects/` (`<slug>.md` & `dossiers/`) kèm `last_edit_source`; `digest.py` đọc `memory.md` + `digest-sources.json`. |
+| **Gemini Web (Google Workspace)** | Đọc `CONTEXT_INDEX.md` trên Drive; chạy mentor skills, `diy-lab-coach`, `The Life Organiser`, Google Calendar/Tasks/Keep/Sheets và `idea-check` (`scan → idea → grill`) trước khi dán sang `flowbot`. |
 
 ## 4. 3 thao tác lõi & Tài liệu tham khảo
 - **Lưu (`WIKI-INGEST`)** · **Hỏi (`WIKI-QUERY`, bật Focus Gate nếu lệch `Active Priorities.md`)** · **Bảo trì (`WIKI-LINT`, ưu tiên `lint_vault.py --strict` 0 token LLM)**.
