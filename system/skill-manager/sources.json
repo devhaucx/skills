@@ -21,10 +21,9 @@
       "last_checked": "2026-12-25",
       "skills": [
         "productivity/reframe",
-        "productivity/sharpen",
-        "productivity/unslop"
+        "productivity/sharpen"
       ],
-      "note": "Bộ 3 skill tư duy & viết gọn: reframe (thuật ngữ chuyên gia), sharpen (đào sâu đề bài), unslop (cắt văn AI)"
+      "note": "Bộ 2 skill tư duy & viết gọn: reframe (thuật ngữ chuyên gia), sharpen (đào sâu đề bài). unslop đã hợp nhất vào content/humanizer."
     },
     "dietrichgebert-ponytail": {
       "remote": "https://github.com/DietrichGebert/ponytail.git",
@@ -46,7 +45,7 @@
       "skills": [
         "content/humanizer"
       ],
-      "note": "Chắt lọc biên tập văn xuôi bớt mùi AI (v5.0.2): 26 patterns A-F, bảo vệ nghĩa/quote, voice matching, bỏ luật cho phép tự thêm fact"
+      "note": "Chắt lọc biên tập văn xuôi bớt mùi AI (v5.0.2, hợp nhất thêm unslop tiếng Việt): 26 patterns A-F, bảo vệ nghĩa/quote, voice matching"
     },
     "jakeschincariol-instagram-agent-skill": {
       "remote": "https://github.com/Jakeschincariol/instagram-agent-skill.git",

@@ -14,7 +14,6 @@ Kho skills cá nhân được phân nhóm theo **chức năng** (`<nhóm>/<skill
 | `handoff` | `productivity/` | Vay mượn (`sources.json`) | Đóng gói phiên hiện tại thành bản bàn giao gọn, che secret (lưu `$TMPDIR`, an toàn cho repo công ty) kèm `Suggested Skills` |
 | `reframe` | `productivity/` | Vay mượn (`sources.json`) | Gọi đúng thuật ngữ chuyên gia, mượn góc nhìn ngành lân cận và viết lại mô tả bằng từ vựng chuẩn |
 | `sharpen` | `productivity/` | Vay mượn (`sources.json`) | Đào sâu đề bài/prompt cấp chuyên gia (sâu hơn, không to hơn) trước khi giao việc |
-| `unslop` | `productivity/` | Vay mượn (`sources.json`) | Cắt sạch mùi "văn AI" khỏi bài viết, tài liệu, email và nội dung marketing |
 | `md-report` | `productivity/` | Tự xây | Xuất báo cáo dữ liệu HTML độc lập từ file Markdown (bảng sort, mục lục, callout, in PDF) + chia sẻ qua Cloudflare Quick Tunnel (`--share`) |
 | `marketing` | `business/` | Tự xây | Bộ tài liệu & nguyên lý marketing (offer, định giá, lead magnet, nội dung, chuyển đổi) |
 | `ai-seo` | `business/` | Vay mượn (`sources.json`) | Tối ưu hiển thị AI (AEO/GEO), audit crawler `robots.txt`/WAF (`check-ai-crawlers.mjs`), agent-readiness & tránh bẫy SEO cũ |
@@ -27,11 +26,21 @@ Kho skills cá nhân được phân nhóm theo **chức năng** (`<nhóm>/<skill
 | `code-review` | `dev/` | Vay mượn (`sources.json`) | Review diff/PR hoặc audit repo theo rủi ro thực tế (caller ngoài diff, expected load, finding 4 phần) + quét sổ nợ `shortcut:` |
 | `unslop-ui` | `dev/` | Tự xây (chắt lọc) | Biến giao diện AI/vibecoded thành UI có cá tính riêng qua Audit → Direction 5 dòng → 9 lượt thiết kế chuẩn |
 | `agent-guards` | `dev/` | Vay mượn (`sources.json`) | Mẫu guard bảo mật tất định cho AI agent (read-only SQL, budget gate, credential isolation, SSRF DNS-pinning, safe Git/PR publishing) |
-| `humanizer` | `content/` | Vay mượn (`sources.json`) | Biên tập văn xuôi bớt mùi AI (cô đọng từ `blader/humanizer` v5.0.2): 26 patterns A–F, bảo vệ nghĩa/quote, voice matching, chống prompt injection, 4 chế độ output |
+| `humanizer` | `content/` | Vay mượn (`sources.json`) | Cắt mùi "văn AI" & biên tập văn xuôi **tiếng Việt + tiếng Anh** (hợp nhất `unslop` + `blader/humanizer` v5.0.2): 26 patterns A–F, bảo vệ nghĩa/quote, voice matching, 4 chế độ output |
 | `short-form` | `content/` | Vay mượn (`sources.json`) | Tạo kịch bản video ngắn + beat sheet (`hooks.md` 26 công thức), carousel, caption (Job A/B), stories & repurpose (kèm `content/templates/voice.md`) |
 | `social-growth` | `content/` | Vay mượn (`sources.json`) | Chiến lược tăng trưởng: nghiên cứu outlier & swipe file, kế hoạch tuần từ chuyện thật, hậu kiểm (hook vs profile) và rubric profile 100 điểm |
 | `social-engage` | `content/` | Vay mượn (`sources.json`) | Tương tác thật: 9 kiểu comment, triage reply 6 bucket (`QUESTION → REEL`), DM theo trigger + 2 follow-up (chống spam/ToS) |
 | `visual-prompt` | `content/` | Tự xây (chắt lọc) | Làm rõ ý thiết kế ảnh & video AI (kiểu `grill-me`) → Visual Spec + prompt 6 khóa (tách vai `@image`, khóa màu/chất liệu, camera/lens, negative space, shot sequence) |
+
+## 3 Luồng điều phối chuẩn & Phân ranh cặp dễ nhầm
+- **Build / Dev:** `idea-check` → `reframe` / `sharpen` → `grill-me` → *(code)* → `code-review` → `ship-judge` → `handoff`
+- **Content / Growth:** `social-growth` → `short-form` / `visual-prompt` → `humanizer` *(VN + EN, đã gộp `unslop`)* → `social-engage` / `measurement-tracking`
+- **Research / Knowledge:** `repo-study` / `competitor-teardown` → `memory-vault` (`WIKI-INGEST`) → `md-report`
+
+| Cặp dễ nhầm | Khác biệt cốt lõi |
+| :--- | :--- |
+| `idea-check` vs `grill-me` | `idea-check`: chưa chắc có nên làm không (soi thị trường, bằng chứng, `Kill Line`) · `grill-me`: đã quyết làm, chốt sạch thiết kế/kế hoạch |
+| `sharpen` vs `reframe` | `sharpen`: làm sâu đề bài/prompt trước khi giao AI · `reframe`: chuẩn hóa từ vựng chuyên gia & góc nhìn ngành lân cận |
 
 ## Setup máy mới (1 lệnh)
 Clone repo `devhaucx/skills` rồi chạy:
@@ -41,5 +50,5 @@ node system/skill-manager/scripts/manage.js link
 Tự động symlink toàn bộ skills vào `~/.claude/skills`, `~/.agents/skills`, `~/.gemini/antigravity-cli/skills` và symlink `system/GLOBAL-RULES.md` vào `~/.claude/CLAUDE.md`, `~/.agents/AGENTS.md`, `~/.gemini/config/AGENTS.md`.
 
 ## Quy ước mở rộng
-- Thêm lĩnh vực mới (ví dụ `finance/`, `content/`) ngang hàng với `system/`, `productivity/`, `business/`, `dev/`.
+- Thêm lĩnh vực mới (ví dụ `finance/`) ngang hàng với `system/`, `productivity/`, `business/`, `content/`, `dev/`.
 - Cập nhật bảng trên và `system/skill-manager/sources.json` (nếu là skill vay mượn) khi thêm hoặc gỡ skill.

@@ -7,7 +7,7 @@ Nguồn quy tắc duy nhất (Single Source of Truth) cho Antigravity, Claude Co
 - Giữ nguyên code, lệnh, đường dẫn, tên biến, con số và các từ phủ định.
 
 ## 2. Skills & Nguồn chuẩn
-- Kho skills tổng nằm ở repo `devhaucx/skills` (symlink ra `~/.agents/skills`, `~/.claude/skills`, `~/.gemini/antigravity-cli/skills`).
+- Kho skills tổng nằm ở repo `devhaucx/skills` (**`PUBLIC`** — không đưa skill/dữ liệu học cá nhân riêng tư vào đây; symlink ra `~/.agents/skills`, `~/.claude/skills`, `~/.gemini/antigravity-cli/skills`).
 - Luôn ưu tiên đọc và dùng skill phù hợp trước khi tự làm tay.
 - Mọi rule riêng của từng repo (`AGENTS.md` / `CLAUDE.md` ở root repo) có độ ưu tiên cao hơn file global này.
 
