@@ -5,7 +5,7 @@ description: Hạ tầng vận hành marketing bền vững: hồ sơ `product-m
 
 # Marketing Ops & Execution Guardrails
 
-Bộ cơ chế vận hành cốt lõi cho AI agent làm marketing dài hạn (bổ sung cho playbook nền tại [business/marketing](../marketing/SKILL.md)).
+Bộ cơ chế vận hành cốt lõi cho AI agent làm marketing dài hạn *(kết hợp với playbook marketing nền trong kho tri thức/`brain` của bạn nếu có, vd: `[[marketing-playbook]]`)*.
 
 ## 1. Shared Context (`product-marketing.md` + `Learnings`)
 - Đặt tại `.agents/product-marketing.md` (nhiều brand/khách hàng: `.agents/brands/<slug>/product-marketing.md`). Mọi skill viết copy, ads, launch, social đọc file này trước.

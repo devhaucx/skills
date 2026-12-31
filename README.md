@@ -15,7 +15,6 @@ Kho skills cá nhân được phân nhóm theo **chức năng** (`<nhóm>/<skill
 | `reframe` | `productivity/` | Vay mượn (`sources.json`) | Gọi đúng thuật ngữ chuyên gia, mượn góc nhìn ngành lân cận và viết lại mô tả bằng từ vựng chuẩn |
 | `sharpen` | `productivity/` | Vay mượn (`sources.json`) | Đào sâu đề bài/prompt cấp chuyên gia (sâu hơn, không to hơn) trước khi giao việc |
 | `md-report` | `productivity/` | Tự xây | Xuất báo cáo dữ liệu HTML độc lập từ file Markdown (bảng sort, mục lục, callout, in PDF) + chia sẻ qua Cloudflare Quick Tunnel (`--share`) |
-| `marketing` | `business/` | Tự xây | Bộ tài liệu & nguyên lý marketing (offer, định giá, lead magnet, nội dung, chuyển đổi) |
 | `ai-seo` | `business/` | Vay mượn (`sources.json`) | Tối ưu hiển thị AI (AEO/GEO), audit crawler `robots.txt`/WAF (`check-ai-crawlers.mjs`), agent-readiness & tránh bẫy SEO cũ |
 | `competitor-teardown` | `business/` | Vay mượn (`sources.json`) | Phân tích ngược đối thủ (`teardown.mjs` 22 subcommands), cluster 6 tuần, chuẩn bằng chứng & battle card trung thực |
 | `measurement-tracking` | `business/` | Vay mượn (`sources.json`) | Conversion tracking, attribution, analytics 4 luật, A/B testing (ASA p-value) & audit paid ads (`Unknown ≠ Fail`) |
